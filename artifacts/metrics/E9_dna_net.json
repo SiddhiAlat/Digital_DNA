@@ -3,20 +3,34 @@
   "model": "dna_net",
   "feature_set": "all",
   "label_col": "y_eventual",
-  "mean_prauc": 0.47749106331986857,
-  "std_prauc": 0.0,
-  "test_prauc": 0.47749106331986857,
-  "test_rocauc": 0.820021645021645,
+  "mean_prauc": 0.4350186073111193,
+  "std_prauc": 0.03836629967019182,
+  "test_prauc": 0.4350186073111193,
+  "test_rocauc": 0.8253710575139146,
   "seeds": [
-    42
+    42,
+    43,
+    44
   ],
   "seed_runs": [
     {
       "seed": 42,
-      "best_val_prauc": 0.2496341520980157,
-      "test_prauc": 0.47749106331986857,
-      "test_rocauc": 0.820021645021645
+      "best_val_prauc": 0.2773642698586015,
+      "test_prauc": 0.3830802038342316,
+      "test_rocauc": 0.8055504019789734
+    },
+    {
+      "seed": 43,
+      "best_val_prauc": 0.3112955068429999,
+      "test_prauc": 0.4473951231936165,
+      "test_rocauc": 0.8394944341372913
+    },
+    {
+      "seed": 44,
+      "best_val_prauc": 0.3277579999950996,
+      "test_prauc": 0.47458049490550985,
+      "test_rocauc": 0.8310683364254793
     }
   ],
-  "training_time_sec": 36.67098522186279
+  "training_time_sec": 48.04017639160156
 }

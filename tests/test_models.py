@@ -1,7 +1,6 @@
 """Test DigitalDNANet forward pass, shapes, and masking (Section 8.2 & 15)."""
 
 import torch
-import pytest
 
 from digitaldna.models.dna_net import DigitalDNANet
 

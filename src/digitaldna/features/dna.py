@@ -1,6 +1,12 @@
 """DNA fusion features: drift index, block drifts, composite flags.
 
-Fully vectorised — no Python loops per student/week.
+Note (BUG-03): The outer group loop is O(n_enrolments) Python iterations.
+The inner per-week computation uses numpy, so it is fast per-step.
+A fully vectorised (zero-Python-loop) version would require a custom
+cumulative-sum prefix-window approach; the current implementation is
+correct and acceptable for synthetic data (~3k enrolments) but will be
+slow on real OULAD (~32k students). TODO: replace inner loop with
+numpy searchsorted+cumsum window for production scale.
 """
 
 from __future__ import annotations
@@ -53,7 +59,9 @@ def _cosine_drift_vectorised(
 
     # --- Baseline: mean of rows where week < baseline_weeks, per enrolment ---
     baseline_sum = np.zeros((n_groups, D), dtype=float)
-    baseline_cnt = np.zeros(n_groups, dtype=float)
+    # BUG-04 FIX: track per-feature NaN-aware counts instead of per-row count.
+    # Using shape (n_groups, D) so each feature dimension is counted independently.
+    baseline_cnt = np.zeros((n_groups, D), dtype=float)
 
     base_mask = weeks < baseline_weeks
     for i in np.where(base_mask)[0]:
@@ -61,10 +69,10 @@ def _cosine_drift_vectorised(
         row = vals[i]
         ok = ~np.isnan(row)
         baseline_sum[g, ok] += row[ok]
-        baseline_cnt[g] += 1  # count rows, not features
+        baseline_cnt[g, ok] += 1  # per-feature count (not per-row)
 
-    # Safe divide
-    baseline_cnt_safe = np.maximum(baseline_cnt, 1).reshape(-1, 1)
+    # Safe divide: where count == 0, denominator becomes 1 (result stays 0)
+    baseline_cnt_safe = np.where(baseline_cnt < 1, 1.0, baseline_cnt)
     baseline_mean = baseline_sum / baseline_cnt_safe  # (n_groups, D)
 
     # --- Current: mean of rows at [week-1, week], per row ---

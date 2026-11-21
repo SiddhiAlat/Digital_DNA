@@ -1,8 +1,6 @@
 """Test demographic fairness audit metrics (Section 10.4 & 15)."""
 
-import numpy as np
 import pandas as pd
-import pytest
 
 from digitaldna.evaluation.fairness import run_fairness_audit
 

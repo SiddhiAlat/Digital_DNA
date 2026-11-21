@@ -17,7 +17,7 @@ def expected_calibration_error(y_true: np.ndarray, y_prob: np.ndarray, n_bins: i
     """Compute Expected Calibration Error (ECE) with equal-width or quantile bins."""
     y_true = np.asarray(y_true).astype(int)
     y_prob = np.asarray(y_prob).astype(float)
-    
+
     bin_limits = np.linspace(0, 1, n_bins + 1)
     ece = 0.0
     n = len(y_true)
@@ -41,7 +41,7 @@ def calibrate_probabilities(
     method: str = "isotonic",
 ) -> np.ndarray:
     """Fit calibrator on validation probabilities and transform test probabilities.
-    
+
     Section 8.3 of spec.
     """
     val_probs = np.asarray(val_probs).clip(0.0, 1.0)
@@ -60,7 +60,7 @@ def calibrate_probabilities(
             log_odds_val = np.log(clipped_val / (1 - clipped_val)).reshape(-1, 1)
             clf = LogisticRegression()
             clf.fit(log_odds_val, val_y)
-            
+
             clipped_test = np.clip(test_probs, eps, 1 - eps)
             log_odds_test = np.log(clipped_test / (1 - clipped_test)).reshape(-1, 1)
             return clf.predict_proba(log_odds_test)[:, 1]

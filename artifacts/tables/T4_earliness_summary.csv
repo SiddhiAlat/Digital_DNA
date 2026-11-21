@@ -1,9 +1,9 @@
 Metric,Value
-Median Lead Time (weeks),23.0 (IQR: 13.8–24.8)
+Median Lead Time (weeks),23.0 (IQR: 13.0–24.8)
 Alerted >= 2 Weeks Early,100.0%
 Alerted >= 4 Weeks Early,100.0%
-Precision-at-Alert,0.364
-Cumulative False Alarm Rate,0.636
+Precision-at-Alert,0.348
+Cumulative False Alarm Rate,0.682
 Early Recall@Week 3,100.0%
 Early Recall@Week 5,100.0%
 Early Recall@Week 8,100.0%

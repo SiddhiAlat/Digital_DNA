@@ -3,11 +3,10 @@
 from __future__ import annotations
 
 from pathlib import Path
-import streamlit as st
+
 import pandas as pd
-import numpy as np
 import plotly.express as px
-import plotly.graph_objects as go
+import streamlit as st
 
 st.set_page_config(page_title="Cohort Overview | Digital DNA", page_icon="📊", layout="wide")
 
@@ -60,7 +59,7 @@ with col_left:
     # Stacked area chart of risk bands by week up to current week
     w_df = sub_df[sub_df["week"] <= cur_week]
     band_counts = w_df.groupby(["week", "band"]).size().reset_index(name="count")
-    
+
     color_map = {"Low": "#008080", "Medium": "#FFA500", "High": "#FF6B6B"}
     fig_area = px.area(
         band_counts,
@@ -104,7 +103,7 @@ top_enrols = (
 if top_enrols:
     heat_df = sub_df[sub_df["enrol_key"].isin(top_enrols) & (sub_df["week"] <= cur_week)]
     piv = heat_df.pivot(index="enrol_key", columns="week", values="risk_calibrated").fillna(0.0)
-    
+
     fig_heat = px.imshow(
         piv,
         labels=dict(x="Week", y="Student Enrolment", color="Risk Probability"),

@@ -3,9 +3,10 @@
 from __future__ import annotations
 
 from pathlib import Path
-import streamlit as st
+
 import pandas as pd
 import plotly.express as px
+import streamlit as st
 
 from digitaldna.app.db import InterventionRecord, OutcomeRecord, init_db
 
@@ -15,7 +16,7 @@ ROOT = Path(__file__).parent.parent.parent.parent.parent.parent
 
 st.title("📝 Interventions & Closed-Loop Feedback")
 st.markdown("""
-Closing the loop on early warnings: Log educator interventions, monitor subsequent student risk trajectory changes, 
+Closing the loop on early warnings: Log educator interventions, monitor subsequent student risk trajectory changes,
 and evaluate support efficacy.
 """)
 
@@ -107,10 +108,10 @@ st.subheader("📊 Closed-Loop Efficacy (Descriptive Feedback)")
 outcomes = session.query(OutcomeRecord).all()
 if outcomes:
     col1, col2 = st.columns([1, 2])
-    
+
     with col1:
         st.markdown("""
-        **Outcome Status Breakdown**  
+        **Outcome Status Breakdown**
         *Note: Efficacy metrics are descriptive correlations, not randomized controlled trial causal guarantees.*
         """)
         out_counts = pd.Series([o.status for o in outcomes]).value_counts().reset_index()

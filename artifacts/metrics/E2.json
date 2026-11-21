@@ -74,7 +74,7 @@
       "high": 0.0
     }
   },
-  "training_time_sec": 1.5034434795379639,
+  "training_time_sec": 1.4674909114837646,
   "feature_cols": [
     "beh__active_days_change_prev2",
     "beh__active_days_w",

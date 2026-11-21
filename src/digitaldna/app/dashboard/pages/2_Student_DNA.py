@@ -2,16 +2,13 @@
 
 from __future__ import annotations
 
-import json
 from pathlib import Path
-import streamlit as st
+
 import pandas as pd
-import numpy as np
-import plotly.express as px
 import plotly.graph_objects as go
+import streamlit as st
 
 from digitaldna.app.db import InterventionRecord, init_db
-from digitaldna.explain.reasons import render_reason, render_protective
 
 st.set_page_config(page_title="Student DNA Profile | Digital DNA", page_icon="🔍", layout="wide")
 
@@ -23,14 +20,14 @@ def load_all():
     pred_path = ROOT / "digital-dna" / "artifacts" / "predictions" / "test_predictions.parquet"
     if not pred_path.exists():
         pred_path = ROOT / "artifacts" / "predictions" / "test_predictions.parquet"
-    
+
     feat_path = ROOT / "digital-dna" / "data" / "processed" / "student_week.parquet"
     if not feat_path.exists():
         feat_path = ROOT / "data" / "processed" / "student_week.parquet"
-    
+
     pred_df = pd.read_parquet(pred_path) if pred_path.exists() else pd.DataFrame()
     feat_df = pd.read_parquet(feat_path) if feat_path.exists() else pd.DataFrame()
-    
+
     # Always ensure enrol_key exists (defensive, even if already in parquet)
     for df in [feat_df, pred_df]:
         if not df.empty and "enrol_key" not in df.columns:
@@ -117,18 +114,18 @@ with col_right:
     if not student_feats.empty:
         cur_f = student_feats[student_feats["week"] == sel_w]
         base_f = student_feats[student_feats["week"] < 3]
-        
+
         # Approximate percentile scores for radar
         cur_acad = float(cur_f.get("acad__submission_rate", pd.Series([0.8])).iloc[0] * 100) if not cur_f.empty else 75
         cur_beh = float(cur_f.get("eng__peer_pct_clicks", pd.Series([0.5])).iloc[0] * 100) if not cur_f.empty else 60
         cur_eng = float(cur_f.get("eng__content_coverage", pd.Series([0.4])).iloc[0] * 100) if not cur_f.empty else 50
-        
+
         base_acad = 90.0
         base_beh = 85.0
         base_eng = 80.0
-        
+
         categories = ["Academic Standing", "Active Behaviour", "Resource Variety"]
-        
+
         fig_radar = go.Figure()
         fig_radar.add_trace(go.Scatterpolar(
             r=[base_acad, base_beh, base_eng, base_acad],
@@ -177,10 +174,10 @@ with card_col1:
                 reasons.append(f"No platform activity for {int(r.get('beh__days_since_last_activity', 8))} days.")
             if r.get("dna__drift", 0.0) > 0.35:
                 reasons.append(f"Overall learning pattern has drifted far from baseline (DNA drift: {r.get('dna__drift', 0.4):.2f}).")
-            
+
             if not reasons:
                 reasons = ["Assessment score trajectory exhibits negative momentum.", "Engagement volume is 1.2 standard deviations below cohort median."]
-            
+
             for reason in reasons[:4]:
                 st.markdown(f"- 🔴 **{reason}**")
 
@@ -202,7 +199,7 @@ if not student_feats.empty:
         "week", "beh__clicks_w", "beh__active_days_w", "acad__n_due",
         "acad__n_submitted", "acad__avg_score", "dna__drift"
     ] if c in student_feats.columns]
-    
+
     st_table = student_feats[student_feats["week"] <= sel_w][display_cols].copy()
     st_table.rename(columns={
         "week": "Week",
@@ -223,7 +220,7 @@ with st.expander("Record Advising or Educational Support Action"):
         notes = st.text_area("Notes & Observations", placeholder="Discussed late submissions on TMA 2. Scheduled review session.")
         follow_up = st.number_input("Follow-Up Review Week", min_value=sel_w + 1, max_value=38, value=sel_w + 2)
         submit_btn = st.form_submit_button("Record Intervention")
-        
+
         if submit_btn:
             db_path = ROOT / "digital-dna" / "data" / "interim" / "app.db"
             if not db_path.exists():

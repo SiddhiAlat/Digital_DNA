@@ -8,7 +8,7 @@ import torch.nn as nn
 
 class DigitalDNANet(nn.Module):
     """Per-week risk from fused academic / behavioural / engagement streams.
-    
+
     Exact architecture from Section 8.2 of the Digital DNA specification.
     """
 
@@ -24,10 +24,13 @@ class DigitalDNANet(nn.Module):
         modality_dropout: float = 0.0,
     ):
         super().__init__()
-        mk = lambda d: nn.Sequential(nn.Linear(d, enc), nn.ReLU(), nn.Dropout(drop))
-        self.e_acad = mk(d_acad)
-        self.e_beh = mk(d_beh)
-        self.e_eng = mk(d_eng)
+        # BUG-11 FIX: replaced lambda assignment (ruff E731) with a named inner function.
+        def _make_encoder(d: int) -> nn.Sequential:
+            return nn.Sequential(nn.Linear(d, enc), nn.ReLU(), nn.Dropout(drop))
+
+        self.e_acad = _make_encoder(d_acad)
+        self.e_beh = _make_encoder(d_beh)
+        self.e_eng = _make_encoder(d_eng)
         self.e_static = nn.Sequential(nn.Linear(d_static, enc), nn.ReLU())
         self.gru = nn.GRU(enc * 4, hid, batch_first=True)
         self.head = nn.Sequential(nn.Dropout(drop), nn.Linear(hid, 1))
@@ -48,13 +51,13 @@ class DigitalDNANet(nn.Module):
         x_static: torch.Tensor,
     ) -> tuple[torch.Tensor, torch.Tensor]:
         """Forward pass.
-        
+
         Args:
             x_acad: (B, T, d_acad)
             x_beh: (B, T, d_beh)
             x_eng: (B, T, d_eng)
             x_static: (B, d_static)
-            
+
         Returns:
             logits: (B, T)
             embeddings: (B, T, hid) — learned Digital DNA embedding trajectory

@@ -3,9 +3,9 @@
 from __future__ import annotations
 
 from pathlib import Path
-import streamlit as st
+
 import pandas as pd
-import numpy as np
+import streamlit as st
 
 # Page configuration
 st.set_page_config(
@@ -72,9 +72,9 @@ current_week = st.sidebar.slider("📅 Semester Week (Time-Replay)", min_value=0
 
 st.sidebar.markdown("---")
 st.sidebar.info("""
-**Seminar Project**  
-*Dept. of Computer Engineering*  
-FrCRCE, Mumbai  
+**Seminar Project**
+*Dept. of Computer Engineering*
+FrCRCE, Mumbai
 Author: Siddhi Alat
 """)
 
@@ -95,14 +95,14 @@ if pred_df.empty:
 else:
     # Filter up to current_week (time-replay safe)
     week_pred = pred_df[pred_df["week"] == current_week]
-    
+
     # Filter by Teacher Profile
     if "Prof. Alat" in teacher_name:
         week_pred = week_pred[week_pred["code_module"] == "AAA"]
     elif "Counselor Jane" in teacher_name:
         week_pred = week_pred[week_pred["code_module"] == "BBB"]
     # Dr. Sharma (Head of Dept) oversees all modules department-wide
-    
+
     col1, col2, col3, col4 = st.columns(4)
     with col1:
         st.metric("Monitored Students", f"{len(week_pred):,}")
@@ -148,7 +148,7 @@ with col_right:
     if st.button("🚀 Load Walkthrough Case Study"):
         st.session_state["demo_student"] = True
         st.success("Case study activated! Navigate to **2 Student DNA** from the sidebar to inspect the student's early-warning trajectory.")
-    
+
     st.markdown("---")
     st.markdown("### Signal Modalities")
     st.markdown("""

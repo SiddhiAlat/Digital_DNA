@@ -6,7 +6,6 @@ import logging
 from pathlib import Path
 from typing import Any
 
-import numpy as np
 import pandas as pd
 
 from digitaldna.data.labels import add_withdraw_day, compute_labels
@@ -144,24 +143,29 @@ def build_weekly_table(
             ["code_module", "code_presentation", "id_student"]
         )["date"].max().reset_index()
         last_click.columns = ["code_module", "code_presentation", "id_student", "last_click_day"]
+        last_click["last_click_day"] = last_click["last_click_day"].astype(float)
         enrol_info = enrol_info.merge(last_click, on=["code_module", "code_presentation", "id_student"], how="left")
-        # Fill imputed withdraw_day
+        # Ensure withdraw_day is float64 so assignment of floats with NaNs never raises TypeError in pandas 3+
+        enrol_info["withdraw_day"] = enrol_info["withdraw_day"].astype(float)
         imputed_mask_new = enrol_info["withdraw_day_imputed"]
-        enrol_info.loc[imputed_mask_new, "withdraw_day"] = enrol_info.loc[imputed_mask_new, "last_click_day"] + 7
-        enrol_info.loc[imputed_mask_new & enrol_info["withdraw_day"].isna(), "withdraw_day"] = (
-            enrol_info.loc[imputed_mask_new & enrol_info["withdraw_day"].isna(), "module_presentation_length"]
-            if "module_presentation_length" in enrol_info.columns
-            else 100
+        enrol_info.loc[imputed_mask_new, "withdraw_day"] = (
+            enrol_info.loc[imputed_mask_new, "last_click_day"].astype(float) + 7.0
         )
-        # Merge module_presentation_length for fallback
+
+        # BUG-13 FIX: Merge module_presentation_length BEFORE the fallback assignment
+        # so the fallback uses the actual course length instead of the hardcoded magic number 100.
         if "module_presentation_length" not in enrol_info.columns:
             enrol_info = enrol_info.merge(
                 courses[["code_module", "code_presentation", "module_presentation_length"]],
                 on=["code_module", "code_presentation"],
                 how="left",
             )
+
+        # For students with no VLE clicks at all, last_click_day is NaN → withdraw_day still NaN.
+        # Fall back to module_presentation_length (actual course length, not a magic number).
         still_nan = enrol_info["withdraw_day_imputed"] & enrol_info["withdraw_day"].isna()
-        enrol_info.loc[still_nan, "withdraw_day"] = enrol_info.loc[still_nan, "module_presentation_length"]
+        if still_nan.any():
+            enrol_info.loc[still_nan, "withdraw_day"] = enrol_info.loc[still_nan, "module_presentation_length"].astype(float)
 
     # Merge withdraw_day info into grid
     grid = grid.merge(

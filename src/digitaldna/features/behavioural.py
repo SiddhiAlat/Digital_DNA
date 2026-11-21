@@ -108,7 +108,10 @@ def _compute_days_since_last(df: pd.DataFrame, enrol_keys: list[str]) -> pd.Seri
             # Last click in this week: approximate as (week * 7 + active days - 1) or week * 7
             if row["beh__clicks_w"] > 0:
                 # Clicked this week: last click was sometime in [week*7, week*7+6]
-                last_seen = row["week"] * 7 + min(row["active_days_raw"] - 1, 6)
+                # BUG-02 FIX: clamp active_days_raw to [0,7] before subtracting 1
+                # to avoid week*7 - 1 when active_days_raw is 0 despite clicks > 0.
+                active_days_safe = max(int(row["active_days_raw"]), 1)
+                last_seen = row["week"] * 7 + min(active_days_safe - 1, 6)
             last_click_days.append(last_seen)
 
         for idx, (_, row) in enumerate(group.iterrows()):

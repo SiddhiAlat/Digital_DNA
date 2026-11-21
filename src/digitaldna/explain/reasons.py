@@ -79,7 +79,7 @@ def render_protective(feature: str, value: float, shap_val: float) -> str:
         return f"Regular study habits (active on {int(value)}/7 days this week)."
     if feature == "eng__forum_active" and value > 0:
         return "Active engagement in course discussions."
-    
+
     pretty = _format_pretty_name(feature)
     return f"{pretty} is currently maintaining a protective buffer."
 

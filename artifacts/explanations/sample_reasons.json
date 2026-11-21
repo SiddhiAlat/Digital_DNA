@@ -1,75 +1,75 @@
 {
   "AAA_2013B_1030_w0": {
-    "risk": 0.6069650053977966,
+    "risk": 0.6647201180458069,
     "band": "High",
     "reasons": [
       {
-        "feature": "eng__forum_clicks_cum",
-        "text": "Forum Clicks Cum = 7.0 contributes to elevated risk.",
-        "shap": 0.21138852834701538,
-        "value": 7.0
-      },
-      {
         "feature": "beh__first_activity_day",
         "text": "First Activity Day = 0.0 contributes to elevated risk.",
-        "shap": 0.19773106276988983,
+        "shap": 0.2660680413246155,
         "value": 0.0
       },
       {
         "feature": "eng__quiz_clicks_cum",
         "text": "Quiz Clicks Cum = 6.0 contributes to elevated risk.",
-        "shap": 0.18872134387493134,
+        "shap": 0.20587356388568878,
         "value": 6.0
       },
       {
-        "feature": "acad__score_drop_last",
-        "text": "Score Drop Last = 0.0 contributes to elevated risk.",
-        "shap": 0.09051920473575592,
-        "value": 0.0
+        "feature": "eng__forum_clicks_cum",
+        "text": "Forum Clicks Cum = 7.0 contributes to elevated risk.",
+        "shap": 0.18124936521053314,
+        "value": 7.0
+      },
+      {
+        "feature": "acad__min_score",
+        "text": "Min Score = nan contributes to elevated risk.",
+        "shap": 0.0973697155714035,
+        "value": NaN
       }
     ],
     "protective": [
       {
         "feature": "ctx__registered_days_before_start",
         "text": "Registered Days Before Start is currently maintaining a protective buffer.",
-        "shap": -0.12203036993741989,
+        "shap": -0.13882626593112946,
         "value": 13.0
       },
       {
-        "feature": "acad__submission_rate",
-        "text": "Submitted all or almost all assessments on time.",
-        "shap": -0.08808045834302902,
-        "value": 1.0
+        "feature": "ctx__studied_credits",
+        "text": "Studied Credits is currently maintaining a protective buffer.",
+        "shap": -0.06823107600212097,
+        "value": 120.0
       }
     ],
     "disclaimer": "Reasons represent statistical associations and risk indicators, not causal certainties. Teacher judgment is required."
   },
   "AAA_2013J_1069_w24": {
-    "risk": 0.15882886946201324,
+    "risk": 0.1600167602300644,
     "band": "High",
     "reasons": [
       {
         "feature": "eng__peer_pct_clicks",
         "text": "Peer Pct Clicks = 0.8 contributes to elevated risk.",
-        "shap": 0.41307181119918823,
+        "shap": 0.4255205988883972,
         "value": 0.8
       },
       {
         "feature": "acad__weighted_avg_score",
         "text": "Weighted Avg Score = 86.6 contributes to elevated risk.",
-        "shap": 0.24408544600009918,
+        "shap": 0.1970401108264923,
         "value": 86.55555555555556
       },
       {
         "feature": "ctx__registered_days_before_start",
         "text": "Registered Days Before Start = 18.0 contributes to elevated risk.",
-        "shap": 0.18574047088623047,
+        "shap": 0.19359230995178223,
         "value": 18.0
       },
       {
         "feature": "beh__first_activity_day",
         "text": "First Activity Day = 0.0 contributes to elevated risk.",
-        "shap": 0.1812446415424347,
+        "shap": 0.1803005188703537,
         "value": 0.0
       }
     ],
@@ -77,134 +77,134 @@
       {
         "feature": "eng__quiz_clicks_cum",
         "text": "Quiz Clicks Cum is currently maintaining a protective buffer.",
-        "shap": -1.0550291538238525,
+        "shap": -0.8988687992095947,
         "value": 337.0
       },
       {
         "feature": "acad__min_score",
         "text": "Min Score is currently maintaining a protective buffer.",
-        "shap": -0.3812869191169739,
+        "shap": -0.35794875025749207,
         "value": 74.2
       }
     ],
     "disclaimer": "Reasons represent statistical associations and risk indicators, not causal certainties. Teacher judgment is required."
   },
   "BBB_2013J_1177_w4": {
-    "risk": 0.2360638976097107,
+    "risk": 0.24852395057678223,
     "band": "High",
     "reasons": [
       {
         "feature": "beh__first_activity_day",
         "text": "First Activity Day = 0.0 contributes to elevated risk.",
-        "shap": 0.22086268663406372,
+        "shap": 0.25630325078964233,
         "value": 0.0
       },
       {
         "feature": "acad__avg_score",
         "text": "Average assessment score is 55%.",
-        "shap": 0.1372123658657074,
+        "shap": 0.16826997697353363,
         "value": 54.8
+      },
+      {
+        "feature": "eng__forum_clicks_cum",
+        "text": "Forum Clicks Cum = 29.0 contributes to elevated risk.",
+        "shap": 0.09980233758687973,
+        "value": 29.0
       },
       {
         "feature": "acad__score_drop_last",
         "text": "Score Drop Last = 0.0 contributes to elevated risk.",
-        "shap": 0.07950156182050705,
+        "shap": 0.06688515841960907,
         "value": 0.0
-      },
-      {
-        "feature": "acad__last_score",
-        "text": "Last Score = 54.8 contributes to elevated risk.",
-        "shap": 0.06955070048570633,
-        "value": 54.8
       }
     ],
     "protective": [
       {
         "feature": "acad__weighted_avg_score",
         "text": "Weighted Avg Score is currently maintaining a protective buffer.",
-        "shap": -0.6806272864341736,
+        "shap": -0.522617757320404,
         "value": 54.8
       },
       {
-        "feature": "acad__min_score",
-        "text": "Min Score is currently maintaining a protective buffer.",
-        "shap": -0.3256317973136902,
-        "value": 54.8
+        "feature": "eng__peer_z_submission_rate",
+        "text": "Peer Z Submission Rate is currently maintaining a protective buffer.",
+        "shap": -0.2363741546869278,
+        "value": 0.4
       }
     ],
     "disclaimer": "Reasons represent statistical associations and risk indicators, not causal certainties. Teacher judgment is required."
   },
   "BBB_2013B_1115_w15": {
-    "risk": 0.09669121354818344,
+    "risk": 0.11652738600969315,
     "band": "High",
     "reasons": [
       {
         "feature": "ctx__registered_days_before_start",
         "text": "Registered Days Before Start = 17.0 contributes to elevated risk.",
-        "shap": 0.20127083361148834,
+        "shap": 0.2573191523551941,
         "value": 17.0
       },
       {
         "feature": "beh__first_activity_day",
         "text": "First Activity Day = 0.0 contributes to elevated risk.",
-        "shap": 0.11027301847934723,
+        "shap": 0.12989957630634308,
         "value": 0.0
+      },
+      {
+        "feature": "eng__content_coverage",
+        "text": "Has opened only 97% of available course materials.",
+        "shap": 0.06803562492132187,
+        "value": 0.9682539682539683
       },
       {
         "feature": "ctx__week",
         "text": "Week = 15.0 contributes to elevated risk.",
-        "shap": 0.09232071787118912,
+        "shap": 0.05665050074458122,
         "value": 15.0
-      },
-      {
-        "feature": "acad__submission_rate",
-        "text": "Submitted only 60% of assessments due so far.",
-        "shap": 0.03811992332339287,
-        "value": 0.6
       }
     ],
     "protective": [
       {
         "feature": "eng__quiz_clicks_cum",
         "text": "Quiz Clicks Cum is currently maintaining a protective buffer.",
-        "shap": -0.8495321869850159,
+        "shap": -0.6218750476837158,
         "value": 207.0
       },
       {
-        "feature": "acad__weighted_avg_score",
-        "text": "Weighted Avg Score is currently maintaining a protective buffer.",
-        "shap": -0.33008432388305664,
-        "value": 69.86363636363636
+        "feature": "acad__min_score",
+        "text": "Min Score is currently maintaining a protective buffer.",
+        "shap": -0.3550508916378021,
+        "value": 49.5
       }
     ],
     "disclaimer": "Reasons represent statistical associations and risk indicators, not causal certainties. Teacher judgment is required."
   },
   "AAA_2013J_1065_w10": {
-    "risk": 0.017576487734913826,
+    "risk": 0.028489533811807632,
     "band": "Low",
     "reasons": [
       {
         "feature": "acad__min_score",
         "text": "Min Score = 80.2 contributes to elevated risk.",
-        "shap": 0.1641666293144226,
+        "shap": 0.2321188747882843,
         "value": 80.2
-      },
-      {
-        "feature": "acad__weighted_avg_score",
-        "text": "Weighted Avg Score = 86.6 contributes to elevated risk.",
-        "shap": 0.15881340205669403,
-        "value": 86.63571428571429
       },
       {
         "feature": "ctx__num_prev_attempts",
         "text": "Num Prev Attempts = 2.0 contributes to elevated risk.",
-        "shap": 0.11211470514535904,
+        "shap": 0.14167605340480804,
         "value": 2.0
+      },
+      {
+        "feature": "acad__weighted_avg_score",
+        "text": "Weighted Avg Score = 86.6 contributes to elevated risk.",
+        "shap": 0.10967493057250977,
+        "value": 86.63571428571429
       },
       {
         "feature": "dna__drift_acad",
         "text": "Drift Acad = 0.8 contributes to elevated risk.",
-        "shap": 0.108640655875206,
+        "shap": 0.0944494754076004,
         "value": 0.8178281868598559
       }
     ],
@@ -212,269 +212,269 @@
       {
         "feature": "eng__peer_pct_clicks",
         "text": "Peer Pct Clicks is currently maintaining a protective buffer.",
-        "shap": -1.569277048110962,
+        "shap": -1.6720093488693237,
         "value": 1.0
       },
       {
         "feature": "ctx__registered_days_before_start",
         "text": "Registered Days Before Start is currently maintaining a protective buffer.",
-        "shap": -0.9327326416969299,
+        "shap": -1.0237927436828613,
         "value": 30.0
       }
     ],
     "disclaimer": "Reasons represent statistical associations and risk indicators, not causal certainties. Teacher judgment is required."
   },
   "BBB_2013J_1177_w9": {
-    "risk": 0.22040955722332,
+    "risk": 0.23905259370803833,
     "band": "High",
     "reasons": [
       {
-        "feature": "eng__quiz_clicks_cum",
-        "text": "Quiz Clicks Cum = 53.0 contributes to elevated risk.",
-        "shap": 0.2041674554347992,
-        "value": 53.0
-      },
-      {
         "feature": "eng__peer_pct_clicks",
         "text": "Peer Pct Clicks = 0.5 contributes to elevated risk.",
-        "shap": 0.14389550685882568,
+        "shap": 0.15017127990722656,
         "value": 0.4583333333333333
+      },
+      {
+        "feature": "eng__quiz_clicks_cum",
+        "text": "Quiz Clicks Cum = 53.0 contributes to elevated risk.",
+        "shap": 0.14455409348011017,
+        "value": 53.0
       },
       {
         "feature": "beh__first_activity_day",
         "text": "First Activity Day = 0.0 contributes to elevated risk.",
-        "shap": 0.0736021101474762,
+        "shap": 0.1445005089044571,
         "value": 0.0
       },
       {
-        "feature": "acad__submission_rate",
-        "text": "Submitted only 67% of assessments due so far.",
-        "shap": 0.06371617317199707,
-        "value": 0.6666666666666666
+        "feature": "ctx__week",
+        "text": "Week = 9.0 contributes to elevated risk.",
+        "shap": 0.06756449490785599,
+        "value": 9.0
       }
     ],
     "protective": [
       {
         "feature": "acad__score_drop_last",
         "text": "Score Drop Last is currently maintaining a protective buffer.",
-        "shap": -0.5670856833457947,
+        "shap": -0.4162448048591614,
         "value": 28.799999999999997
       },
       {
-        "feature": "acad__min_score",
-        "text": "Min Score is currently maintaining a protective buffer.",
-        "shap": -0.2754046320915222,
-        "value": 54.8
+        "feature": "acad__score_trend",
+        "text": "Score Trend is currently maintaining a protective buffer.",
+        "shap": -0.3071143925189972,
+        "value": 28.799999999999983
       }
     ],
     "disclaimer": "Reasons represent statistical associations and risk indicators, not causal certainties. Teacher judgment is required."
   },
   "AAA_2013B_1015_w30": {
-    "risk": 0.053729038685560226,
-    "band": "High",
+    "risk": 0.03408258035778999,
+    "band": "Low",
     "reasons": [
       {
         "feature": "beh__first_activity_day",
         "text": "First Activity Day = 0.0 contributes to elevated risk.",
-        "shap": 0.2239408791065216,
+        "shap": 0.15810129046440125,
         "value": 0.0
       },
       {
         "feature": "acad__weighted_avg_score",
         "text": "Weighted Avg Score = 84.3 contributes to elevated risk.",
-        "shap": 0.16388334333896637,
+        "shap": 0.10446562618017197,
         "value": 84.35
       },
       {
         "feature": "ctx__studied_credits",
         "text": "Studied Credits = 180.0 contributes to elevated risk.",
-        "shap": 0.09091842174530029,
+        "shap": 0.0919552892446518,
         "value": 180.0
       },
       {
-        "feature": "acad__avg_score",
-        "text": "Average assessment score is 84%.",
-        "shap": 0.0759236291050911,
-        "value": 84.35
+        "feature": "eng__peer_pct_clicks",
+        "text": "Peer Pct Clicks = 0.7 contributes to elevated risk.",
+        "shap": 0.0304885171353817,
+        "value": 0.6666666666666666
       }
     ],
     "protective": [
       {
         "feature": "ctx__registered_days_before_start",
         "text": "Registered Days Before Start is currently maintaining a protective buffer.",
-        "shap": -1.2296169996261597,
+        "shap": -1.4605392217636108,
         "value": 29.0
       },
       {
         "feature": "ctx__week",
         "text": "Week is currently maintaining a protective buffer.",
-        "shap": -0.6604183316230774,
+        "shap": -0.6123011708259583,
         "value": 30.0
       }
     ],
     "disclaimer": "Reasons represent statistical associations and risk indicators, not causal certainties. Teacher judgment is required."
   },
   "BBB_2013J_1182_w4": {
-    "risk": 0.43624594807624817,
+    "risk": 0.3141838610172272,
     "band": "High",
     "reasons": [
       {
         "feature": "acad__min_score",
         "text": "Min Score = 95.8 contributes to elevated risk.",
-        "shap": 0.2683349549770355,
+        "shap": 0.2738230526447296,
         "value": 95.8
       },
       {
-        "feature": "acad__weighted_avg_score",
-        "text": "Weighted Avg Score = 95.8 contributes to elevated risk.",
-        "shap": 0.17484161257743835,
-        "value": 95.8
-      },
-      {
-        "feature": "acad__avg_score",
-        "text": "Average assessment score is 96%.",
-        "shap": 0.09603825211524963,
-        "value": 95.8
+        "feature": "eng__quiz_clicks_cum",
+        "text": "Quiz Clicks Cum = 75.0 contributes to elevated risk.",
+        "shap": 0.10878781229257584,
+        "value": 75.0
       },
       {
         "feature": "acad__score_drop_last",
         "text": "Score Drop Last = 0.0 contributes to elevated risk.",
-        "shap": 0.08895877748727798,
+        "shap": 0.09588334709405899,
         "value": 0.0
+      },
+      {
+        "feature": "acad__weighted_avg_score",
+        "text": "Weighted Avg Score = 95.8 contributes to elevated risk.",
+        "shap": 0.08809570223093033,
+        "value": 95.8
       }
     ],
     "protective": [
       {
         "feature": "beh__clicks_roll4_mean",
         "text": "Clicks Roll4 Mean is currently maintaining a protective buffer.",
-        "shap": -0.27583152055740356,
+        "shap": -0.3179108500480652,
         "value": 85.75
       },
       {
         "feature": "ctx__num_prev_attempts",
         "text": "Num Prev Attempts is currently maintaining a protective buffer.",
-        "shap": -0.12924756109714508,
+        "shap": -0.21666449308395386,
         "value": 2.0
       }
     ],
     "disclaimer": "Reasons represent statistical associations and risk indicators, not causal certainties. Teacher judgment is required."
   },
   "AAA_2013J_1066_w16": {
-    "risk": 0.07403993606567383,
-    "band": "High",
+    "risk": 0.05766965076327324,
+    "band": "Low",
     "reasons": [
       {
         "feature": "eng__quiz_clicks_cum",
         "text": "Quiz Clicks Cum = 0.0 contributes to elevated risk.",
-        "shap": 0.3535827398300171,
-        "value": 0.0
-      },
-      {
-        "feature": "beh__clicks_roll2_mean",
-        "text": "Clicks Roll2 Mean = 0.0 contributes to elevated risk.",
-        "shap": 0.141177237033844,
+        "shap": 0.24667951464653015,
         "value": 0.0
       },
       {
         "feature": "eng__forum_clicks_cum",
         "text": "Forum Clicks Cum = 0.0 contributes to elevated risk.",
-        "shap": 0.10274001955986023,
+        "shap": 0.1638573557138443,
         "value": 0.0
       },
       {
-        "feature": "acad__score_trend",
-        "text": "Assessment scores are falling (trend +2.3 points per assessment).",
-        "shap": 0.08765320479869843,
-        "value": 2.300000000000003
+        "feature": "ctx__registered_days_before_start",
+        "text": "Registered Days Before Start = 14.0 contributes to elevated risk.",
+        "shap": 0.08958686888217926,
+        "value": 14.0
+      },
+      {
+        "feature": "beh__days_since_last_activity",
+        "text": "No activity for 120 days.",
+        "shap": 0.07755091786384583,
+        "value": 120.0
       }
     ],
     "protective": [
       {
         "feature": "beh__first_activity_day",
         "text": "First Activity Day is currently maintaining a protective buffer.",
-        "shap": -0.8643781542778015,
+        "shap": -0.8560444712638855,
         "value": 240.0
       },
       {
-        "feature": "eng__peer_z_submission_rate",
-        "text": "Peer Z Submission Rate is currently maintaining a protective buffer.",
-        "shap": -0.5286700129508972,
-        "value": 1.4797522482707912
+        "feature": "acad__n_submitted",
+        "text": "N Submitted is currently maintaining a protective buffer.",
+        "shap": -0.5017967820167542,
+        "value": 5.0
       }
     ],
     "disclaimer": "Reasons represent statistical associations and risk indicators, not causal certainties. Teacher judgment is required."
   },
   "BBB_2013B_1124_w26": {
-    "risk": 0.03649795800447464,
-    "band": "Low",
+    "risk": 0.06249801814556122,
+    "band": "High",
     "reasons": [
       {
         "feature": "ctx__registered_days_before_start",
         "text": "Registered Days Before Start = 18.0 contributes to elevated risk.",
-        "shap": 0.07099276781082153,
+        "shap": 0.1494046151638031,
         "value": 18.0
       },
       {
         "feature": "ctx__num_prev_attempts",
         "text": "Num Prev Attempts = 2.0 contributes to elevated risk.",
-        "shap": 0.06628026068210602,
+        "shap": 0.06950047612190247,
         "value": 2.0
       },
       {
-        "feature": "beh__clicks_change_prev2",
-        "text": "Online activity is down 198% compared with the previous two weeks.",
-        "shap": 0.011457006447017193,
-        "value": 1.975609756097561
+        "feature": "acad__avg_lateness_days",
+        "text": "Submissions are on average 2.3 days late.",
+        "shap": 0.0372135192155838,
+        "value": 2.3333333333333335
       },
       {
-        "feature": "dna__drift_eng",
-        "text": "Drift Eng = 1.4 contributes to elevated risk.",
-        "shap": 0.01132635772228241,
-        "value": 1.4276742331757206
+        "feature": "acad__submission_rate",
+        "text": "Submitted only 60% of assessments due so far.",
+        "shap": 0.03207070007920265,
+        "value": 0.6
       }
     ],
     "protective": [
       {
         "feature": "eng__quiz_clicks_cum",
         "text": "Quiz Clicks Cum is currently maintaining a protective buffer.",
-        "shap": -1.4313093423843384,
+        "shap": -1.0069098472595215,
         "value": 312.0
       },
       {
         "feature": "eng__forum_clicks_cum",
         "text": "Forum Clicks Cum is currently maintaining a protective buffer.",
-        "shap": -0.24749480187892914,
+        "shap": -0.39010053873062134,
         "value": 438.0
       }
     ],
     "disclaimer": "Reasons represent statistical associations and risk indicators, not causal certainties. Teacher judgment is required."
   },
   "BBB_2013B_1148_w34": {
-    "risk": 0.15725845098495483,
+    "risk": 0.16374355554580688,
     "band": "High",
     "reasons": [
       {
         "feature": "acad__avg_score",
         "text": "Average assessment score is 55%.",
-        "shap": 0.700478732585907,
+        "shap": 0.6418406963348389,
         "value": 55.025000000000006
       },
       {
         "feature": "eng__peer_pct_clicks",
         "text": "Peer Pct Clicks = 0.2 contributes to elevated risk.",
-        "shap": 0.08261585235595703,
+        "shap": 0.08890707045793533,
         "value": 0.25
       },
       {
-        "feature": "acad__last_score",
-        "text": "Last Score = 42.3 contributes to elevated risk.",
-        "shap": 0.07676343619823456,
-        "value": 42.3
+        "feature": "beh__clicks_w",
+        "text": "Clicks W = 0.0 contributes to elevated risk.",
+        "shap": 0.04948344826698303,
+        "value": 0.0
       },
       {
         "feature": "ctx__registered_days_before_start",
         "text": "Registered Days Before Start = 19.0 contributes to elevated risk.",
-        "shap": 0.07054448872804642,
+        "shap": 0.04563252627849579,
         "value": 19.0
       }
     ],
@@ -482,89 +482,89 @@
       {
         "feature": "ctx__week",
         "text": "Week is currently maintaining a protective buffer.",
-        "shap": -0.8154275417327881,
+        "shap": -0.8449537754058838,
         "value": 34.0
       },
       {
         "feature": "acad__min_score",
         "text": "Min Score is currently maintaining a protective buffer.",
-        "shap": -0.3160649240016937,
+        "shap": -0.3528255820274353,
         "value": 42.3
       }
     ],
     "disclaimer": "Reasons represent statistical associations and risk indicators, not causal certainties. Teacher judgment is required."
   },
   "AAA_2013B_1030_w16": {
-    "risk": 0.5038164854049683,
+    "risk": 0.677854597568512,
     "band": "High",
     "reasons": [
       {
         "feature": "beh__first_activity_day",
         "text": "First Activity Day = 0.0 contributes to elevated risk.",
-        "shap": 0.19332125782966614,
+        "shap": 0.34173399209976196,
         "value": 0.0
-      },
-      {
-        "feature": "acad__n_submitted",
-        "text": "N Submitted = 1.0 contributes to elevated risk.",
-        "shap": 0.16669969260692596,
-        "value": 1.0
       },
       {
         "feature": "acad__min_score",
         "text": "Min Score = 100.0 contributes to elevated risk.",
-        "shap": 0.14620853960514069,
+        "shap": 0.1827012151479721,
         "value": 100.0
       },
       {
-        "feature": "acad__weighted_avg_score",
-        "text": "Weighted Avg Score = 100.0 contributes to elevated risk.",
-        "shap": 0.14127762615680695,
-        "value": 100.0
+        "feature": "acad__n_submitted",
+        "text": "N Submitted = 1.0 contributes to elevated risk.",
+        "shap": 0.16726256906986237,
+        "value": 1.0
+      },
+      {
+        "feature": "ctx__num_prev_attempts",
+        "text": "Num Prev Attempts = 0.0 contributes to elevated risk.",
+        "shap": 0.1468578279018402,
+        "value": 0.0
       }
     ],
     "protective": [
       {
         "feature": "eng__peer_pct_clicks",
         "text": "Peer Pct Clicks is currently maintaining a protective buffer.",
-        "shap": -0.48579537868499756,
+        "shap": -0.28434136509895325,
         "value": 0.09302325581395349
       },
       {
         "feature": "ctx__registered_days_before_start",
         "text": "Registered Days Before Start is currently maintaining a protective buffer.",
-        "shap": -0.16662685573101044,
+        "shap": -0.18899686634540558,
         "value": 13.0
       }
     ],
     "disclaimer": "Reasons represent statistical associations and risk indicators, not causal certainties. Teacher judgment is required."
   },
   "BBB_2013J_1152_w18": {
-    "risk": 0.3557240068912506,
+    "risk": 0.38439592719078064,
     "band": "High",
     "reasons": [
       {
         "feature": "ctx__registered_days_before_start",
         "text": "Registered Days Before Start = 17.0 contributes to elevated risk.",
-        "shap": 0.2405834197998047,
+        "shap": 0.28882431983947754,
         "value": 17.0
-      },
-      {
-        "feature": "eng__quiz_clicks_cum",
-        "text": "Quiz Clicks Cum = 67.0 contributes to elevated risk.",
-        "shap": 0.1862962245941162,
-        "value": 67.0
       },
       {
         "feature": "eng__peer_pct_clicks",
         "text": "Peer Pct Clicks = 0.2 contributes to elevated risk.",
-        "shap": 0.18413536250591278,
+        "shap": 0.14550833404064178,
         "value": 0.2222222222222222
+      },
+      {
+        "feature": "eng__quiz_clicks_cum",
+        "text": "Quiz Clicks Cum = 67.0 contributes to elevated risk.",
+        "shap": 0.1196652352809906,
+        "value": 67.0
       },
       {
         "feature": "acad__avg_score",
         "text": "Average assessment score is 64%.",
-        "shap": 0.0927017480134964,
+        "shap": 0.11841718852519989,
         "value": 63.699999999999996
       }
     ],
@@ -572,449 +572,449 @@
       {
         "feature": "ctx__studied_credits",
         "text": "Studied Credits is currently maintaining a protective buffer.",
-        "shap": -0.41467365622520447,
+        "shap": -0.47428759932518005,
         "value": 60.0
       },
       {
-        "feature": "acad__score_drop_last",
-        "text": "Score Drop Last is currently maintaining a protective buffer.",
-        "shap": -0.28926578164100647,
-        "value": 19.400000000000006
+        "feature": "acad__min_score",
+        "text": "Min Score is currently maintaining a protective buffer.",
+        "shap": -0.21931324899196625,
+        "value": 50.8
       }
     ],
     "disclaimer": "Reasons represent statistical associations and risk indicators, not causal certainties. Teacher judgment is required."
   },
   "AAA_2013B_1045_w31": {
-    "risk": 0.06441151350736618,
-    "band": "High",
+    "risk": 0.05901304632425308,
+    "band": "Low",
     "reasons": [
       {
         "feature": "eng__peer_pct_clicks",
         "text": "Peer Pct Clicks = 0.4 contributes to elevated risk.",
-        "shap": 0.14189045131206512,
+        "shap": 0.13356731832027435,
         "value": 0.4166666666666667
-      },
-      {
-        "feature": "acad__min_score",
-        "text": "Min Score = 86.7 contributes to elevated risk.",
-        "shap": 0.1153881847858429,
-        "value": 86.7
       },
       {
         "feature": "acad__weighted_avg_score",
         "text": "Weighted Avg Score = 91.3 contributes to elevated risk.",
-        "shap": 0.11482777446508408,
+        "shap": 0.07460130751132965,
         "value": 91.27142857142857
       },
       {
-        "feature": "eng__content_coverage",
-        "text": "Has opened only 96% of available course materials.",
-        "shap": 0.055943407118320465,
-        "value": 0.9583333333333334
+        "feature": "acad__last_score",
+        "text": "Last Score = 86.7 contributes to elevated risk.",
+        "shap": 0.06017273664474487,
+        "value": 86.7
+      },
+      {
+        "feature": "acad__min_score",
+        "text": "Min Score = 86.7 contributes to elevated risk.",
+        "shap": 0.047636765986680984,
+        "value": 86.7
       }
     ],
     "protective": [
       {
         "feature": "ctx__week",
         "text": "Week is currently maintaining a protective buffer.",
-        "shap": -0.8713677525520325,
+        "shap": -0.9437238574028015,
         "value": 31.0
       },
       {
         "feature": "ctx__registered_days_before_start",
         "text": "Registered Days Before Start is currently maintaining a protective buffer.",
-        "shap": -0.5993198156356812,
+        "shap": -0.6356123685836792,
         "value": 3.0
       }
     ],
     "disclaimer": "Reasons represent statistical associations and risk indicators, not causal certainties. Teacher judgment is required."
   },
   "AAA_2013B_1016_w4": {
-    "risk": 0.42660781741142273,
+    "risk": 0.36931297183036804,
     "band": "High",
     "reasons": [
       {
         "feature": "beh__first_activity_day",
         "text": "First Activity Day = 0.0 contributes to elevated risk.",
-        "shap": 0.22542214393615723,
+        "shap": 0.25019896030426025,
         "value": 0.0
-      },
-      {
-        "feature": "eng__quiz_clicks_cum",
-        "text": "Quiz Clicks Cum = 33.0 contributes to elevated risk.",
-        "shap": 0.1541929543018341,
-        "value": 33.0
-      },
-      {
-        "feature": "eng__peer_pct_clicks",
-        "text": "Peer Pct Clicks = 0.8 contributes to elevated risk.",
-        "shap": 0.14242543280124664,
-        "value": 0.8
       },
       {
         "feature": "ctx__num_prev_attempts",
         "text": "Num Prev Attempts = 0.0 contributes to elevated risk.",
-        "shap": 0.1330808848142624,
+        "shap": 0.2156493067741394,
         "value": 0.0
+      },
+      {
+        "feature": "eng__peer_pct_clicks",
+        "text": "Peer Pct Clicks = 0.8 contributes to elevated risk.",
+        "shap": 0.13667701184749603,
+        "value": 0.8
+      },
+      {
+        "feature": "acad__min_score",
+        "text": "Min Score = 75.1 contributes to elevated risk.",
+        "shap": 0.13402166962623596,
+        "value": 75.1
       }
     ],
     "protective": [
       {
-        "feature": "acad__weighted_avg_score",
-        "text": "Weighted Avg Score is currently maintaining a protective buffer.",
-        "shap": -0.35806673765182495,
-        "value": 75.1
-      },
-      {
         "feature": "ctx__registered_days_before_start",
         "text": "Registered Days Before Start is currently maintaining a protective buffer.",
-        "shap": -0.34592142701148987,
+        "shap": -0.5319615602493286,
         "value": 4.0
+      },
+      {
+        "feature": "acad__weighted_avg_score",
+        "text": "Weighted Avg Score is currently maintaining a protective buffer.",
+        "shap": -0.2396470457315445,
+        "value": 75.1
       }
     ],
     "disclaimer": "Reasons represent statistical associations and risk indicators, not causal certainties. Teacher judgment is required."
   },
   "AAA_2013J_1078_w9": {
-    "risk": 0.48329970240592957,
+    "risk": 0.5977514386177063,
     "band": "High",
     "reasons": [
       {
         "feature": "eng__quiz_clicks_cum",
         "text": "Quiz Clicks Cum = 0.0 contributes to elevated risk.",
-        "shap": 0.5653325915336609,
+        "shap": 0.5585006475448608,
         "value": 0.0
       },
       {
-        "feature": "beh__clicks_roll2_mean",
-        "text": "Clicks Roll2 Mean = 0.0 contributes to elevated risk.",
-        "shap": 0.18780800700187683,
-        "value": 0.0
+        "feature": "eng__forum_clicks_cum",
+        "text": "Forum Clicks Cum = 8.0 contributes to elevated risk.",
+        "shap": 0.20415525138378143,
+        "value": 8.0
       },
       {
         "feature": "acad__n_submitted",
         "text": "N Submitted = 1.0 contributes to elevated risk.",
-        "shap": 0.18379732966423035,
+        "shap": 0.18116901814937592,
         "value": 1.0
       },
       {
-        "feature": "acad__avg_lateness_days",
-        "text": "Submissions are on average 8.0 days late.",
-        "shap": 0.12190470099449158,
-        "value": 8.0
+        "feature": "beh__first_activity_day",
+        "text": "First Activity Day = 2.0 contributes to elevated risk.",
+        "shap": 0.13213761150836945,
+        "value": 2.0
       }
     ],
     "protective": [
       {
         "feature": "ctx__studied_credits",
         "text": "Studied Credits is currently maintaining a protective buffer.",
-        "shap": -0.4840204119682312,
+        "shap": -0.5627956390380859,
         "value": 60.0
       },
       {
         "feature": "eng__peer_pct_clicks",
         "text": "Peer Pct Clicks is currently maintaining a protective buffer.",
-        "shap": -0.3501908779144287,
+        "shap": -0.2371320128440857,
         "value": 0.16666666666666666
       }
     ],
     "disclaimer": "Reasons represent statistical associations and risk indicators, not causal certainties. Teacher judgment is required."
   },
   "AAA_2013B_1045_w32": {
-    "risk": 0.06589431315660477,
+    "risk": 0.061374012380838394,
     "band": "High",
     "reasons": [
       {
         "feature": "eng__peer_pct_clicks",
         "text": "Peer Pct Clicks = 0.4 contributes to elevated risk.",
-        "shap": 0.14857400953769684,
+        "shap": 0.1277160495519638,
         "value": 0.4
-      },
-      {
-        "feature": "acad__min_score",
-        "text": "Min Score = 86.7 contributes to elevated risk.",
-        "shap": 0.12883053719997406,
-        "value": 86.7
       },
       {
         "feature": "acad__weighted_avg_score",
         "text": "Weighted Avg Score = 91.3 contributes to elevated risk.",
-        "shap": 0.11478837579488754,
+        "shap": 0.0711546316742897,
         "value": 91.27142857142857
       },
       {
-        "feature": "eng__content_coverage",
-        "text": "Has opened only 96% of available course materials.",
-        "shap": 0.055943407118320465,
-        "value": 0.9583333333333334
+        "feature": "acad__last_score",
+        "text": "Last Score = 86.7 contributes to elevated risk.",
+        "shap": 0.06442596018314362,
+        "value": 86.7
+      },
+      {
+        "feature": "acad__min_score",
+        "text": "Min Score = 86.7 contributes to elevated risk.",
+        "shap": 0.04926340654492378,
+        "value": 86.7
       }
     ],
     "protective": [
       {
         "feature": "ctx__week",
         "text": "Week is currently maintaining a protective buffer.",
-        "shap": -0.8841241002082825,
+        "shap": -0.9585920572280884,
         "value": 32.0
       },
       {
         "feature": "ctx__registered_days_before_start",
         "text": "Registered Days Before Start is currently maintaining a protective buffer.",
-        "shap": -0.595973789691925,
+        "shap": -0.6361782550811768,
         "value": 3.0
       }
     ],
     "disclaimer": "Reasons represent statistical associations and risk indicators, not causal certainties. Teacher judgment is required."
   },
   "BBB_2013J_1152_w3": {
-    "risk": 0.8118002414703369,
+    "risk": 0.7729186415672302,
     "band": "High",
     "reasons": [
       {
         "feature": "ctx__registered_days_before_start",
         "text": "Registered Days Before Start = 17.0 contributes to elevated risk.",
-        "shap": 0.3177315890789032,
+        "shap": 0.33110311627388,
         "value": 17.0
+      },
+      {
+        "feature": "eng__forum_clicks_cum",
+        "text": "Forum Clicks Cum = 14.0 contributes to elevated risk.",
+        "shap": 0.19525298476219177,
+        "value": 14.0
       },
       {
         "feature": "eng__quiz_clicks_cum",
         "text": "Quiz Clicks Cum = 12.0 contributes to elevated risk.",
-        "shap": 0.24896234273910522,
+        "shap": 0.17721733450889587,
         "value": 12.0
-      },
-      {
-        "feature": "eng__peer_pct_clicks",
-        "text": "Peer Pct Clicks = 0.2 contributes to elevated risk.",
-        "shap": 0.21013706922531128,
-        "value": 0.24
       },
       {
         "feature": "beh__clicks_roll2_mean",
         "text": "Clicks Roll2 Mean = 8.0 contributes to elevated risk.",
-        "shap": 0.18494047224521637,
+        "shap": 0.17313973605632782,
         "value": 8.0
       }
     ],
     "protective": [
       {
-        "feature": "ctx__studied_credits",
-        "text": "Studied Credits is currently maintaining a protective buffer.",
-        "shap": -0.09925995767116547,
-        "value": 60.0
-      },
-      {
         "feature": "ctx__num_prev_attempts",
         "text": "Num Prev Attempts is currently maintaining a protective buffer.",
-        "shap": -0.09910333901643753,
+        "shap": -0.1354413777589798,
         "value": 1.0
+      },
+      {
+        "feature": "ctx__studied_credits",
+        "text": "Studied Credits is currently maintaining a protective buffer.",
+        "shap": -0.10851558297872543,
+        "value": 60.0
       }
     ],
     "disclaimer": "Reasons represent statistical associations and risk indicators, not causal certainties. Teacher judgment is required."
   },
   "AAA_2013J_1093_w24": {
-    "risk": 0.13422751426696777,
+    "risk": 0.0878937765955925,
     "band": "High",
     "reasons": [
       {
+        "feature": "acad__avg_score",
+        "text": "Average assessment score is 46%.",
+        "shap": 0.13405810296535492,
+        "value": 45.95
+      },
+      {
+        "feature": "ctx__studied_credits",
+        "text": "Studied Credits = 180.0 contributes to elevated risk.",
+        "shap": 0.11383847147226334,
+        "value": 180.0
+      },
+      {
         "feature": "acad__last_score",
         "text": "Last Score = 55.3 contributes to elevated risk.",
-        "shap": 0.16697481274604797,
+        "shap": 0.11356586962938309,
         "value": 55.3
       },
       {
         "feature": "eng__peer_pct_clicks",
         "text": "Peer Pct Clicks = 0.4 contributes to elevated risk.",
-        "shap": 0.09167862683534622,
+        "shap": 0.09208998084068298,
         "value": 0.375
-      },
-      {
-        "feature": "ctx__studied_credits",
-        "text": "Studied Credits = 180.0 contributes to elevated risk.",
-        "shap": 0.08523844927549362,
-        "value": 180.0
-      },
-      {
-        "feature": "ctx__week",
-        "text": "Week = 24.0 contributes to elevated risk.",
-        "shap": 0.08339657634496689,
-        "value": 24.0
       }
     ],
     "protective": [
       {
-        "feature": "acad__weighted_avg_score",
-        "text": "Weighted Avg Score is currently maintaining a protective buffer.",
-        "shap": -0.8831075429916382,
-        "value": 45.95
-      },
-      {
         "feature": "beh__first_activity_day",
         "text": "First Activity Day is currently maintaining a protective buffer.",
-        "shap": -0.7353643178939819,
+        "shap": -1.0073151588439941,
         "value": 13.0
+      },
+      {
+        "feature": "acad__weighted_avg_score",
+        "text": "Weighted Avg Score is currently maintaining a protective buffer.",
+        "shap": -0.7324858903884888,
+        "value": 45.95
       }
     ],
     "disclaimer": "Reasons represent statistical associations and risk indicators, not causal certainties. Teacher judgment is required."
   },
   "BBB_2013J_1165_w4": {
-    "risk": 0.8151164650917053,
+    "risk": 0.8274679780006409,
     "band": "High",
     "reasons": [
       {
-        "feature": "eng__forum_clicks_cum",
-        "text": "Forum Clicks Cum = 8.0 contributes to elevated risk.",
-        "shap": 0.2576143443584442,
-        "value": 8.0
-      },
-      {
         "feature": "ctx__registered_days_before_start",
         "text": "Registered Days Before Start = 18.0 contributes to elevated risk.",
-        "shap": 0.23745404183864594,
+        "shap": 0.35535526275634766,
         "value": 18.0
+      },
+      {
+        "feature": "eng__forum_clicks_cum",
+        "text": "Forum Clicks Cum = 8.0 contributes to elevated risk.",
+        "shap": 0.2979985773563385,
+        "value": 8.0
       },
       {
         "feature": "eng__quiz_clicks_cum",
         "text": "Quiz Clicks Cum = 22.0 contributes to elevated risk.",
-        "shap": 0.23072317242622375,
+        "shap": 0.23923718929290771,
         "value": 22.0
       },
       {
-        "feature": "eng__peer_pct_clicks",
-        "text": "Peer Pct Clicks = 0.4 contributes to elevated risk.",
-        "shap": 0.1943703144788742,
-        "value": 0.4
+        "feature": "eng__peer_z_submission_rate",
+        "text": "Peer Z Submission Rate = -0.6 contributes to elevated risk.",
+        "shap": 0.2288285195827484,
+        "value": -0.6
       }
     ],
     "protective": [
       {
         "feature": "ctx__num_prev_attempts",
         "text": "Num Prev Attempts is currently maintaining a protective buffer.",
-        "shap": -0.05417259410023689,
+        "shap": -0.07694320380687714,
         "value": 2.0
       },
       {
         "feature": "ctx__module_AAA",
         "text": "Module Aaa is currently maintaining a protective buffer.",
-        "shap": -0.032552991062402725,
+        "shap": -0.07114724814891815,
         "value": 0.0
       }
     ],
     "disclaimer": "Reasons represent statistical associations and risk indicators, not causal certainties. Teacher judgment is required."
   },
   "BBB_2013J_1158_w6": {
-    "risk": 0.27218204736709595,
+    "risk": 0.3239935040473938,
     "band": "High",
     "reasons": [
       {
-        "feature": "acad__min_score",
-        "text": "Min Score = 76.1 contributes to elevated risk.",
-        "shap": 0.1376252919435501,
-        "value": 76.1
-      },
-      {
         "feature": "ctx__registered_days_before_start",
         "text": "Registered Days Before Start = 27.0 contributes to elevated risk.",
-        "shap": 0.12977218627929688,
+        "shap": 0.3296833038330078,
         "value": 27.0
-      },
-      {
-        "feature": "eng__quiz_clicks_cum",
-        "text": "Quiz Clicks Cum = 56.0 contributes to elevated risk.",
-        "shap": 0.08399023115634918,
-        "value": 56.0
       },
       {
         "feature": "dna__drift_acad",
         "text": "Drift Acad = 0.7 contributes to elevated risk.",
-        "shap": 0.060177214443683624,
+        "shap": 0.08534698933362961,
         "value": 0.6517893280374394
+      },
+      {
+        "feature": "acad__score_drop_last",
+        "text": "Score Drop Last = -2.3 contributes to elevated risk.",
+        "shap": 0.07662209123373032,
+        "value": -2.3000000000000114
+      },
+      {
+        "feature": "acad__min_score",
+        "text": "Min Score = 76.1 contributes to elevated risk.",
+        "shap": 0.06672511994838715,
+        "value": 76.1
       }
     ],
     "protective": [
       {
         "feature": "beh__first_activity_day",
         "text": "First Activity Day is currently maintaining a protective buffer.",
-        "shap": -0.31007832288742065,
+        "shap": -0.3272473216056824,
         "value": 4.0
       },
       {
-        "feature": "eng__peer_z_submission_rate",
-        "text": "Peer Z Submission Rate is currently maintaining a protective buffer.",
-        "shap": -0.169051855802536,
-        "value": 1.1643614149320956
+        "feature": "eng__forum_clicks_cum",
+        "text": "Forum Clicks Cum is currently maintaining a protective buffer.",
+        "shap": -0.1821046769618988,
+        "value": 91.0
       }
     ],
     "disclaimer": "Reasons represent statistical associations and risk indicators, not causal certainties. Teacher judgment is required."
   },
   "AAA_2013J_1066_w13": {
-    "risk": 0.07059206068515778,
-    "band": "High",
+    "risk": 0.057654645293951035,
+    "band": "Low",
     "reasons": [
-      {
-        "feature": "eng__quiz_clicks_cum",
-        "text": "Quiz Clicks Cum = 0.0 contributes to elevated risk.",
-        "shap": 0.33735042810440063,
-        "value": 0.0
-      },
       {
         "feature": "eng__forum_clicks_cum",
         "text": "Forum Clicks Cum = 0.0 contributes to elevated risk.",
-        "shap": 0.14865919947624207,
+        "shap": 0.23422569036483765,
         "value": 0.0
+      },
+      {
+        "feature": "eng__quiz_clicks_cum",
+        "text": "Quiz Clicks Cum = 0.0 contributes to elevated risk.",
+        "shap": 0.23117835819721222,
+        "value": 0.0
+      },
+      {
+        "feature": "ctx__registered_days_before_start",
+        "text": "Registered Days Before Start = 14.0 contributes to elevated risk.",
+        "shap": 0.08741316199302673,
+        "value": 14.0
       },
       {
         "feature": "beh__clicks_roll2_mean",
         "text": "Clicks Roll2 Mean = 0.0 contributes to elevated risk.",
-        "shap": 0.1422608494758606,
+        "shap": 0.0685604140162468,
         "value": 0.0
-      },
-      {
-        "feature": "acad__score_trend",
-        "text": "Assessment scores are falling (trend +2.3 points per assessment).",
-        "shap": 0.08785800635814667,
-        "value": 2.300000000000003
       }
     ],
     "protective": [
       {
         "feature": "beh__first_activity_day",
         "text": "First Activity Day is currently maintaining a protective buffer.",
-        "shap": -0.8650757074356079,
+        "shap": -0.8684671521186829,
         "value": 240.0
       },
       {
-        "feature": "eng__peer_z_submission_rate",
-        "text": "Peer Z Submission Rate is currently maintaining a protective buffer.",
-        "shap": -0.5286700129508972,
-        "value": 1.5017266192766423
+        "feature": "acad__n_submitted",
+        "text": "N Submitted is currently maintaining a protective buffer.",
+        "shap": -0.5017967820167542,
+        "value": 5.0
       }
     ],
     "disclaimer": "Reasons represent statistical associations and risk indicators, not causal certainties. Teacher judgment is required."
   },
   "AAA_2013J_1066_w5": {
-    "risk": 0.3015640676021576,
+    "risk": 0.23246730864048004,
     "band": "High",
     "reasons": [
       {
         "feature": "eng__quiz_clicks_cum",
         "text": "Quiz Clicks Cum = 0.0 contributes to elevated risk.",
-        "shap": 0.4641038179397583,
+        "shap": 0.36533504724502563,
+        "value": 0.0
+      },
+      {
+        "feature": "eng__forum_clicks_cum",
+        "text": "Forum Clicks Cum = 0.0 contributes to elevated risk.",
+        "shap": 0.27498045563697815,
         "value": 0.0
       },
       {
         "feature": "acad__n_submitted",
         "text": "N Submitted = 1.0 contributes to elevated risk.",
-        "shap": 0.2038114368915558,
+        "shap": 0.18971094489097595,
         "value": 1.0
-      },
-      {
-        "feature": "beh__clicks_roll2_mean",
-        "text": "Clicks Roll2 Mean = 0.0 contributes to elevated risk.",
-        "shap": 0.12997902929782867,
-        "value": 0.0
       },
       {
         "feature": "ctx__registered_days_before_start",
         "text": "Registered Days Before Start = 14.0 contributes to elevated risk.",
-        "shap": 0.10950864851474762,
+        "shap": 0.1307658553123474,
         "value": 14.0
       }
     ],
@@ -1022,89 +1022,89 @@
       {
         "feature": "beh__first_activity_day",
         "text": "First Activity Day is currently maintaining a protective buffer.",
-        "shap": -0.6625648736953735,
+        "shap": -0.7387076020240784,
         "value": 240.0
       },
       {
         "feature": "ctx__module_AAA",
         "text": "Module Aaa is currently maintaining a protective buffer.",
-        "shap": -0.440462201833725,
+        "shap": -0.43302488327026367,
         "value": 1.0
       }
     ],
     "disclaimer": "Reasons represent statistical associations and risk indicators, not causal certainties. Teacher judgment is required."
   },
   "BBB_2013J_1177_w3": {
-    "risk": 0.571293294429779,
+    "risk": 0.5780673623085022,
     "band": "High",
     "reasons": [
       {
         "feature": "beh__first_activity_day",
         "text": "First Activity Day = 0.0 contributes to elevated risk.",
-        "shap": 0.2693174183368683,
+        "shap": 0.306762158870697,
         "value": 0.0
       },
       {
         "feature": "eng__quiz_clicks_cum",
         "text": "Quiz Clicks Cum = 37.0 contributes to elevated risk.",
-        "shap": 0.22097952663898468,
+        "shap": 0.1995801478624344,
         "value": 37.0
       },
       {
         "feature": "eng__forum_clicks_cum",
         "text": "Forum Clicks Cum = 23.0 contributes to elevated risk.",
-        "shap": 0.11629114300012589,
+        "shap": 0.11491134017705917,
         "value": 23.0
       },
       {
-        "feature": "acad__weighted_avg_score",
-        "text": "Weighted Avg Score = 77.6 contributes to elevated risk.",
-        "shap": 0.08557478338479996,
-        "value": 77.57499999999999
+        "feature": "acad__min_score",
+        "text": "Min Score = nan contributes to elevated risk.",
+        "shap": 0.09381658583879471,
+        "value": NaN
       }
     ],
     "protective": [
       {
-        "feature": "beh__clicks_roll2_mean",
-        "text": "Clicks Roll2 Mean is currently maintaining a protective buffer.",
-        "shap": -0.09042183309793472,
-        "value": 69.5
+        "feature": "ctx__registered_days_before_start",
+        "text": "Registered Days Before Start is currently maintaining a protective buffer.",
+        "shap": -0.11726704239845276,
+        "value": 10.0
       },
       {
-        "feature": "acad__submission_rate",
-        "text": "Submitted all or almost all assessments on time.",
-        "shap": -0.0872083231806755,
-        "value": 1.0
+        "feature": "beh__clicks_roll2_mean",
+        "text": "Clicks Roll2 Mean is currently maintaining a protective buffer.",
+        "shap": -0.08697646111249924,
+        "value": 69.5
       }
     ],
     "disclaimer": "Reasons represent statistical associations and risk indicators, not causal certainties. Teacher judgment is required."
   },
   "BBB_2013J_1177_w33": {
-    "risk": 0.02316959947347641,
+    "risk": 0.02891068533062935,
     "band": "Low",
     "reasons": [
       {
-        "feature": "eng__peer_pct_clicks",
-        "text": "Peer Pct Clicks = 0.5 contributes to elevated risk.",
-        "shap": 0.08010311424732208,
-        "value": 0.4857142857142857
-      },
-      {
         "feature": "beh__first_activity_day",
         "text": "First Activity Day = 0.0 contributes to elevated risk.",
-        "shap": 0.07869404554367065,
+        "shap": 0.13798896968364716,
         "value": 0.0
+      },
+      {
+        "feature": "eng__peer_pct_clicks",
+        "text": "Peer Pct Clicks = 0.5 contributes to elevated risk.",
+        "shap": 0.08533060550689697,
+        "value": 0.4857142857142857
       },
       {
         "feature": "dna__drift_beh",
         "text": "Drift Beh = 0.7 contributes to elevated risk.",
-        "shap": 0.026415525004267693,
+        "shap": 0.03301940858364105,
         "value": 0.7026063583984272
       },
       {
         "feature": "acad__n_missed",
         "text": "Missed 1 assessment(s) so far.",
-        "shap": 0.025450192391872406,
+        "shap": 0.0240936279296875,
         "value": 1.0
       }
     ],
@@ -1112,539 +1112,359 @@
       {
         "feature": "ctx__week",
         "text": "Week is currently maintaining a protective buffer.",
-        "shap": -0.8696551322937012,
+        "shap": -0.9064509868621826,
         "value": 33.0
       },
       {
         "feature": "eng__quiz_clicks_cum",
         "text": "Quiz Clicks Cum is currently maintaining a protective buffer.",
-        "shap": -0.6701353788375854,
+        "shap": -0.5248920917510986,
         "value": 189.0
       }
     ],
     "disclaimer": "Reasons represent statistical associations and risk indicators, not causal certainties. Teacher judgment is required."
   },
   "BBB_2013J_1182_w26": {
-    "risk": 0.03873084485530853,
+    "risk": 0.0388176403939724,
     "band": "Low",
     "reasons": [
       {
-        "feature": "acad__weighted_avg_score",
-        "text": "Weighted Avg Score = 86.8 contributes to elevated risk.",
-        "shap": 0.10363951325416565,
-        "value": 86.82142857142857
-      },
-      {
         "feature": "eng__peer_pct_clicks",
         "text": "Peer Pct Clicks = 0.9 contributes to elevated risk.",
-        "shap": 0.09984488785266876,
+        "shap": 0.11151786148548126,
         "value": 0.875
       },
       {
         "feature": "ctx__studied_credits",
         "text": "Studied Credits = 180.0 contributes to elevated risk.",
-        "shap": 0.08153800666332245,
+        "shap": 0.08003426343202591,
         "value": 180.0
       },
       {
-        "feature": "acad__last_score",
-        "text": "Last Score = 48.5 contributes to elevated risk.",
-        "shap": 0.05138126760721207,
-        "value": 48.5
+        "feature": "acad__weighted_avg_score",
+        "text": "Weighted Avg Score = 86.8 contributes to elevated risk.",
+        "shap": 0.07307920604944229,
+        "value": 86.82142857142857
+      },
+      {
+        "feature": "beh__clicks_roll4_std",
+        "text": "Clicks Roll4 Std = 49.9 contributes to elevated risk.",
+        "shap": 0.057998888194561005,
+        "value": 49.92243984422236
       }
     ],
     "protective": [
       {
         "feature": "eng__quiz_clicks_cum",
         "text": "Quiz Clicks Cum is currently maintaining a protective buffer.",
-        "shap": -1.068637490272522,
+        "shap": -0.9601724743843079,
         "value": 322.0
       },
       {
         "feature": "acad__min_score",
         "text": "Min Score is currently maintaining a protective buffer.",
-        "shap": -0.46847495436668396,
+        "shap": -0.4458855390548706,
         "value": 48.5
       }
     ],
     "disclaimer": "Reasons represent statistical associations and risk indicators, not causal certainties. Teacher judgment is required."
   },
   "AAA_2013J_1093_w19": {
-    "risk": 0.16676528751850128,
+    "risk": 0.11119633913040161,
     "band": "High",
     "reasons": [
       {
+        "feature": "eng__peer_pct_clicks",
+        "text": "Peer Pct Clicks = 0.4 contributes to elevated risk.",
+        "shap": 0.14621718227863312,
+        "value": 0.37209302325581395
+      },
+      {
         "feature": "acad__last_score",
         "text": "Last Score = 55.3 contributes to elevated risk.",
-        "shap": 0.20542407035827637,
+        "shap": 0.1331247091293335,
         "value": 55.3
       },
       {
-        "feature": "eng__peer_pct_clicks",
-        "text": "Peer Pct Clicks = 0.4 contributes to elevated risk.",
-        "shap": 0.14196886122226715,
-        "value": 0.37209302325581395
+        "feature": "acad__avg_score",
+        "text": "Average assessment score is 46%.",
+        "shap": 0.12939193844795227,
+        "value": 45.95
       },
       {
         "feature": "beh__clicks_roll2_mean",
         "text": "Clicks Roll2 Mean = 8.0 contributes to elevated risk.",
-        "shap": 0.0971314013004303,
+        "shap": 0.09696868062019348,
         "value": 8.0
-      },
-      {
-        "feature": "ctx__studied_credits",
-        "text": "Studied Credits = 180.0 contributes to elevated risk.",
-        "shap": 0.08592745661735535,
-        "value": 180.0
       }
     ],
     "protective": [
       {
-        "feature": "acad__weighted_avg_score",
-        "text": "Weighted Avg Score is currently maintaining a protective buffer.",
-        "shap": -0.9280882477760315,
-        "value": 45.95
-      },
-      {
         "feature": "beh__first_activity_day",
         "text": "First Activity Day is currently maintaining a protective buffer.",
-        "shap": -0.8669674396514893,
+        "shap": -1.182015299797058,
         "value": 13.0
+      },
+      {
+        "feature": "acad__weighted_avg_score",
+        "text": "Weighted Avg Score is currently maintaining a protective buffer.",
+        "shap": -0.725003182888031,
+        "value": 45.95
       }
     ],
     "disclaimer": "Reasons represent statistical associations and risk indicators, not causal certainties. Teacher judgment is required."
   },
   "BBB_2013B_1148_w20": {
-    "risk": 0.32212531566619873,
+    "risk": 0.28461042046546936,
     "band": "High",
     "reasons": [
       {
         "feature": "acad__avg_score",
         "text": "Average assessment score is 55%.",
-        "shap": 0.31722328066825867,
+        "shap": 0.38032734394073486,
         "value": 55.025000000000006
       },
       {
         "feature": "eng__peer_pct_clicks",
         "text": "Peer Pct Clicks = 0.2 contributes to elevated risk.",
-        "shap": 0.18112102150917053,
+        "shap": 0.16801920533180237,
         "value": 0.24444444444444444
       },
       {
         "feature": "ctx__registered_days_before_start",
         "text": "Registered Days Before Start = 19.0 contributes to elevated risk.",
-        "shap": 0.13272243738174438,
+        "shap": 0.10257408022880554,
         "value": 19.0
       },
       {
-        "feature": "beh__clicks_roll2_mean",
-        "text": "Clicks Roll2 Mean = 16.0 contributes to elevated risk.",
-        "shap": 0.1025780439376831,
-        "value": 16.0
+        "feature": "beh__clicks_roll4_mean",
+        "text": "Clicks Roll4 Mean = 11.2 contributes to elevated risk.",
+        "shap": 0.07505125552415848,
+        "value": 11.25
       }
     ],
     "protective": [
       {
-        "feature": "acad__weighted_avg_score",
-        "text": "Weighted Avg Score is currently maintaining a protective buffer.",
-        "shap": -0.45377179980278015,
-        "value": 55.69285714285714
-      },
-      {
         "feature": "acad__min_score",
         "text": "Min Score is currently maintaining a protective buffer.",
-        "shap": -0.3458423912525177,
+        "shap": -0.41707348823547363,
         "value": 42.3
+      },
+      {
+        "feature": "acad__weighted_avg_score",
+        "text": "Weighted Avg Score is currently maintaining a protective buffer.",
+        "shap": -0.39149904251098633,
+        "value": 55.69285714285714
       }
     ],
     "disclaimer": "Reasons represent statistical associations and risk indicators, not causal certainties. Teacher judgment is required."
   },
   "BBB_2013J_1165_w10": {
-    "risk": 0.4010200500488281,
+    "risk": 0.39282846450805664,
     "band": "High",
     "reasons": [
       {
         "feature": "eng__peer_pct_clicks",
         "text": "Peer Pct Clicks = 0.4 contributes to elevated risk.",
-        "shap": 0.194618359208107,
+        "shap": 0.2021753042936325,
         "value": 0.4166666666666667
-      },
-      {
-        "feature": "acad__score_trend",
-        "text": "Assessment scores are falling (trend +10.3 points per assessment).",
-        "shap": 0.15045605599880219,
-        "value": 10.299999999999985
-      },
-      {
-        "feature": "eng__quiz_clicks_cum",
-        "text": "Quiz Clicks Cum = 52.0 contributes to elevated risk.",
-        "shap": 0.13797511160373688,
-        "value": 52.0
       },
       {
         "feature": "acad__avg_score",
         "text": "Average assessment score is 63%.",
-        "shap": 0.1167774647474289,
+        "shap": 0.18845002353191376,
         "value": 63.15
+      },
+      {
+        "feature": "acad__score_trend",
+        "text": "Assessment scores are falling (trend +10.3 points per assessment).",
+        "shap": 0.17807646095752716,
+        "value": 10.299999999999985
+      },
+      {
+        "feature": "ctx__registered_days_before_start",
+        "text": "Registered Days Before Start = 18.0 contributes to elevated risk.",
+        "shap": 0.14129413664340973,
+        "value": 18.0
       }
     ],
     "protective": [
       {
         "feature": "acad__score_drop_last",
         "text": "Score Drop Last is currently maintaining a protective buffer.",
-        "shap": -0.6866327524185181,
+        "shap": -0.48656463623046875,
         "value": 10.299999999999997
       },
       {
         "feature": "acad__weighted_avg_score",
         "text": "Weighted Avg Score is currently maintaining a protective buffer.",
-        "shap": -0.2129676789045334,
+        "shap": -0.16064156591892242,
         "value": 63.885714285714286
       }
     ],
     "disclaimer": "Reasons represent statistical associations and risk indicators, not causal certainties. Teacher judgment is required."
   },
   "AAA_2013J_1068_w8": {
-    "risk": 0.8458743691444397,
+    "risk": 0.8479416370391846,
     "band": "High",
     "reasons": [
       {
         "feature": "beh__first_activity_day",
         "text": "First Activity Day = 0.0 contributes to elevated risk.",
-        "shap": 0.3785477876663208,
+        "shap": 0.3361567258834839,
         "value": 0.0
-      },
-      {
-        "feature": "ctx__registered_days_before_start",
-        "text": "Registered Days Before Start = 7.0 contributes to elevated risk.",
-        "shap": 0.30325618386268616,
-        "value": 7.0
       },
       {
         "feature": "acad__min_score",
         "text": "Min Score = 86.2 contributes to elevated risk.",
-        "shap": 0.23918940126895905,
+        "shap": 0.2777276337146759,
         "value": 86.2
       },
       {
-        "feature": "acad__avg_score",
-        "text": "Average assessment score is 87%.",
-        "shap": 0.197151780128479,
-        "value": 87.2
+        "feature": "ctx__registered_days_before_start",
+        "text": "Registered Days Before Start = 7.0 contributes to elevated risk.",
+        "shap": 0.21422766149044037,
+        "value": 7.0
+      },
+      {
+        "feature": "acad__last_score",
+        "text": "Last Score = 87.0 contributes to elevated risk.",
+        "shap": 0.16467733681201935,
+        "value": 87.0
       }
     ],
     "protective": [
       {
         "feature": "eng__peer_z_submission_rate",
         "text": "Peer Z Submission Rate is currently maintaining a protective buffer.",
-        "shap": -0.33214813470840454,
-        "value": 1.3460807623222248
+        "shap": -0.13367383182048798,
+        "value": 0.5066666666666667
       },
       {
-        "feature": "acad__n_submitted",
-        "text": "N Submitted is currently maintaining a protective buffer.",
-        "shap": -0.1086515560746193,
-        "value": 3.0
+        "feature": "eng__forum_clicks_cum",
+        "text": "Forum Clicks Cum is currently maintaining a protective buffer.",
+        "shap": -0.09925318509340286,
+        "value": 98.0
       }
     ],
     "disclaimer": "Reasons represent statistical associations and risk indicators, not causal certainties. Teacher judgment is required."
   },
   "AAA_2013J_1067_w11": {
-    "risk": 0.5434663891792297,
+    "risk": 0.3958471715450287,
     "band": "High",
     "reasons": [
       {
         "feature": "eng__quiz_clicks_cum",
         "text": "Quiz Clicks Cum = 0.0 contributes to elevated risk.",
-        "shap": 0.49133267998695374,
+        "shap": 0.4305754601955414,
+        "value": 0.0
+      },
+      {
+        "feature": "eng__forum_clicks_cum",
+        "text": "Forum Clicks Cum = 0.0 contributes to elevated risk.",
+        "shap": 0.2529546916484833,
         "value": 0.0
       },
       {
         "feature": "ctx__registered_days_before_start",
         "text": "Registered Days Before Start = 7.0 contributes to elevated risk.",
-        "shap": 0.3445529043674469,
+        "shap": 0.23378071188926697,
         "value": 7.0
       },
       {
         "feature": "acad__n_submitted",
         "text": "N Submitted = 1.0 contributes to elevated risk.",
-        "shap": 0.21244299411773682,
+        "shap": 0.19719365239143372,
         "value": 1.0
-      },
-      {
-        "feature": "eng__forum_clicks_cum",
-        "text": "Forum Clicks Cum = 0.0 contributes to elevated risk.",
-        "shap": 0.12721864879131317,
-        "value": 0.0
       }
     ],
     "protective": [
       {
         "feature": "beh__first_activity_day",
         "text": "First Activity Day is currently maintaining a protective buffer.",
-        "shap": -0.6192777752876282,
+        "shap": -0.7868064641952515,
         "value": 240.0
       },
       {
         "feature": "ctx__module_AAA",
         "text": "Module Aaa is currently maintaining a protective buffer.",
-        "shap": -0.4757297933101654,
+        "shap": -0.49400418996810913,
         "value": 1.0
       }
     ],
     "disclaimer": "Reasons represent statistical associations and risk indicators, not causal certainties. Teacher judgment is required."
   },
   "BBB_2013J_1158_w3": {
-    "risk": 0.48708492517471313,
+    "risk": 0.5563348531723022,
     "band": "High",
     "reasons": [
       {
-        "feature": "eng__quiz_clicks_cum",
-        "text": "Quiz Clicks Cum = 36.0 contributes to elevated risk.",
-        "shap": 0.23438404500484467,
-        "value": 36.0
-      },
-      {
         "feature": "ctx__registered_days_before_start",
         "text": "Registered Days Before Start = 27.0 contributes to elevated risk.",
-        "shap": 0.21551163494586945,
+        "shap": 0.3199068307876587,
         "value": 27.0
       },
       {
-        "feature": "acad__weighted_avg_score",
-        "text": "Weighted Avg Score = 77.6 contributes to elevated risk.",
-        "shap": 0.07880310714244843,
-        "value": 77.57499999999999
+        "feature": "eng__quiz_clicks_cum",
+        "text": "Quiz Clicks Cum = 36.0 contributes to elevated risk.",
+        "shap": 0.1941002905368805,
+        "value": 36.0
       },
       {
         "feature": "dna__drift_acad",
         "text": "Drift Acad = 0.0 contributes to elevated risk.",
-        "shap": 0.06798133999109268,
+        "shap": 0.10288753360509872,
         "value": 1.1102230246251565e-16
+      },
+      {
+        "feature": "acad__min_score",
+        "text": "Min Score = nan contributes to elevated risk.",
+        "shap": 0.08576340973377228,
+        "value": NaN
       }
     ],
     "protective": [
       {
         "feature": "beh__first_activity_day",
         "text": "First Activity Day is currently maintaining a protective buffer.",
-        "shap": -0.2133341133594513,
+        "shap": -0.26687920093536377,
         "value": 4.0
       },
       {
-        "feature": "eng__peer_pct_clicks",
-        "text": "Peer Pct Clicks is currently maintaining a protective buffer.",
-        "shap": -0.1560446172952652,
-        "value": 0.72
+        "feature": "beh__clicks_roll4_mean",
+        "text": "Clicks Roll4 Mean is currently maintaining a protective buffer.",
+        "shap": -0.14108261466026306,
+        "value": 62.0
       }
     ],
     "disclaimer": "Reasons represent statistical associations and risk indicators, not causal certainties. Teacher judgment is required."
   },
   "AAA_2013J_1082_w0": {
-    "risk": 0.5189439654350281,
+    "risk": 0.4537927806377411,
     "band": "High",
     "reasons": [
       {
         "feature": "eng__quiz_clicks_cum",
         "text": "Quiz Clicks Cum = 0.0 contributes to elevated risk.",
-        "shap": 0.26740825176239014,
+        "shap": 0.25489112734794617,
         "value": 0.0
       },
       {
         "feature": "eng__forum_clicks_cum",
         "text": "Forum Clicks Cum = 0.0 contributes to elevated risk.",
-        "shap": 0.17677068710327148,
+        "shap": 0.2006986290216446,
         "value": 0.0
       },
       {
         "feature": "acad__n_submitted",
         "text": "N Submitted = 0.0 contributes to elevated risk.",
-        "shap": 0.12789945304393768,
+        "shap": 0.13031092286109924,
         "value": 0.0
-      },
-      {
-        "feature": "beh__clicks_roll2_mean",
-        "text": "Clicks Roll2 Mean = 0.0 contributes to elevated risk.",
-        "shap": 0.10489065200090408,
-        "value": 0.0
-      }
-    ],
-    "protective": [
-      {
-        "feature": "eng__peer_pct_clicks",
-        "text": "Peer Pct Clicks is currently maintaining a protective buffer.",
-        "shap": -0.31568244099617004,
-        "value": 0.12
-      },
-      {
-        "feature": "ctx__registered_days_before_start",
-        "text": "Registered Days Before Start is currently maintaining a protective buffer.",
-        "shap": -0.20378607511520386,
-        "value": 27.0
-      }
-    ],
-    "disclaimer": "Reasons represent statistical associations and risk indicators, not causal certainties. Teacher judgment is required."
-  },
-  "BBB_2013B_1148_w17": {
-    "risk": 0.24673554301261902,
-    "band": "High",
-    "reasons": [
-      {
-        "feature": "acad__avg_score",
-        "text": "Average assessment score is 55%.",
-        "shap": 0.34003788232803345,
-        "value": 55.025000000000006
-      },
-      {
-        "feature": "eng__peer_pct_clicks",
-        "text": "Peer Pct Clicks = 0.3 contributes to elevated risk.",
-        "shap": 0.15392577648162842,
-        "value": 0.28888888888888886
-      },
-      {
-        "feature": "ctx__week",
-        "text": "Week = 17.0 contributes to elevated risk.",
-        "shap": 0.07958735525608063,
-        "value": 17.0
-      },
-      {
-        "feature": "ctx__registered_days_before_start",
-        "text": "Registered Days Before Start = 19.0 contributes to elevated risk.",
-        "shap": 0.07937224209308624,
-        "value": 19.0
-      }
-    ],
-    "protective": [
-      {
-        "feature": "acad__weighted_avg_score",
-        "text": "Weighted Avg Score is currently maintaining a protective buffer.",
-        "shap": -0.4879472553730011,
-        "value": 55.69285714285714
-      },
-      {
-        "feature": "acad__min_score",
-        "text": "Min Score is currently maintaining a protective buffer.",
-        "shap": -0.3268710672855377,
-        "value": 42.3
-      }
-    ],
-    "disclaimer": "Reasons represent statistical associations and risk indicators, not causal certainties. Teacher judgment is required."
-  },
-  "BBB_2013J_1182_w22": {
-    "risk": 0.041564080864191055,
-    "band": "High",
-    "reasons": [
-      {
-        "feature": "acad__weighted_avg_score",
-        "text": "Weighted Avg Score = 86.8 contributes to elevated risk.",
-        "shap": 0.09159255027770996,
-        "value": 86.82142857142857
-      },
-      {
-        "feature": "ctx__week",
-        "text": "Week = 22.0 contributes to elevated risk.",
-        "shap": 0.08455522358417511,
-        "value": 22.0
-      },
-      {
-        "feature": "ctx__studied_credits",
-        "text": "Studied Credits = 180.0 contributes to elevated risk.",
-        "shap": 0.07101529836654663,
-        "value": 180.0
-      },
-      {
-        "feature": "acad__last_score",
-        "text": "Last Score = 48.5 contributes to elevated risk.",
-        "shap": 0.03299109637737274,
-        "value": 48.5
-      }
-    ],
-    "protective": [
-      {
-        "feature": "eng__quiz_clicks_cum",
-        "text": "Quiz Clicks Cum is currently maintaining a protective buffer.",
-        "shap": -1.0695602893829346,
-        "value": 289.0
-      },
-      {
-        "feature": "acad__min_score",
-        "text": "Min Score is currently maintaining a protective buffer.",
-        "shap": -0.4772338569164276,
-        "value": 48.5
-      }
-    ],
-    "disclaimer": "Reasons represent statistical associations and risk indicators, not causal certainties. Teacher judgment is required."
-  },
-  "BBB_2013B_1132_w31": {
-    "risk": 0.0490034818649292,
-    "band": "High",
-    "reasons": [
-      {
-        "feature": "acad__weighted_avg_score",
-        "text": "Weighted Avg Score = 79.5 contributes to elevated risk.",
-        "shap": 0.15895426273345947,
-        "value": 79.54
-      },
-      {
-        "feature": "ctx__num_prev_attempts",
-        "text": "Num Prev Attempts = 0.0 contributes to elevated risk.",
-        "shap": 0.10586127638816833,
-        "value": 0.0
-      },
-      {
-        "feature": "acad__is_banked_share",
-        "text": "Is Banked Share = 0.3 contributes to elevated risk.",
-        "shap": 0.09195411205291748,
-        "value": 0.3333333333333333
-      },
-      {
-        "feature": "beh__clicks_roll4_mean",
-        "text": "Clicks Roll4 Mean = 40.5 contributes to elevated risk.",
-        "shap": 0.08496695011854172,
-        "value": 40.5
-      }
-    ],
-    "protective": [
-      {
-        "feature": "ctx__week",
-        "text": "Week is currently maintaining a protective buffer.",
-        "shap": -0.8484948873519897,
-        "value": 31.0
-      },
-      {
-        "feature": "eng__quiz_clicks_cum",
-        "text": "Quiz Clicks Cum is currently maintaining a protective buffer.",
-        "shap": -0.6703798770904541,
-        "value": 199.0
-      }
-    ],
-    "disclaimer": "Reasons represent statistical associations and risk indicators, not causal certainties. Teacher judgment is required."
-  },
-  "BBB_2013B_1124_w3": {
-    "risk": 0.4342540204524994,
-    "band": "High",
-    "reasons": [
-      {
-        "feature": "eng__quiz_clicks_cum",
-        "text": "Quiz Clicks Cum = 46.0 contributes to elevated risk.",
-        "shap": 0.18106421828269958,
-        "value": 46.0
-      },
-      {
-        "feature": "ctx__registered_days_before_start",
-        "text": "Registered Days Before Start = 18.0 contributes to elevated risk.",
-        "shap": 0.16786222159862518,
-        "value": 18.0
-      },
-      {
-        "feature": "acad__weighted_avg_score",
-        "text": "Weighted Avg Score = 77.6 contributes to elevated risk.",
-        "shap": 0.0826980397105217,
-        "value": 77.57499999999999
       },
       {
         "feature": "acad__min_score",
         "text": "Min Score = nan contributes to elevated risk.",
-        "shap": 0.0749158263206482,
+        "shap": 0.10678285360336304,
         "value": NaN
       }
     ],
@@ -1652,179 +1472,359 @@
       {
         "feature": "eng__peer_pct_clicks",
         "text": "Peer Pct Clicks is currently maintaining a protective buffer.",
-        "shap": -0.19147391617298126,
-        "value": 0.72
+        "shap": -0.38852670788764954,
+        "value": 0.12
       },
       {
-        "feature": "beh__clicks_roll2_mean",
-        "text": "Clicks Roll2 Mean is currently maintaining a protective buffer.",
-        "shap": -0.154130220413208,
-        "value": 80.0
+        "feature": "ctx__registered_days_before_start",
+        "text": "Registered Days Before Start is currently maintaining a protective buffer.",
+        "shap": -0.2740301489830017,
+        "value": 27.0
       }
     ],
     "disclaimer": "Reasons represent statistical associations and risk indicators, not causal certainties. Teacher judgment is required."
   },
-  "BBB_2013B_1124_w14": {
-    "risk": 0.09055639058351517,
+  "BBB_2013B_1148_w17": {
+    "risk": 0.2493487298488617,
     "band": "High",
     "reasons": [
       {
-        "feature": "ctx__registered_days_before_start",
-        "text": "Registered Days Before Start = 18.0 contributes to elevated risk.",
-        "shap": 0.13400787115097046,
-        "value": 18.0
+        "feature": "acad__avg_score",
+        "text": "Average assessment score is 55%.",
+        "shap": 0.38880786299705505,
+        "value": 55.025000000000006
       },
       {
         "feature": "eng__peer_pct_clicks",
-        "text": "Peer Pct Clicks = 0.8 contributes to elevated risk.",
-        "shap": 0.12657545506954193,
-        "value": 0.7555555555555555
+        "text": "Peer Pct Clicks = 0.3 contributes to elevated risk.",
+        "shap": 0.16548991203308105,
+        "value": 0.28888888888888886
       },
       {
         "feature": "ctx__week",
-        "text": "Week = 14.0 contributes to elevated risk.",
-        "shap": 0.08829951286315918,
-        "value": 14.0
+        "text": "Week = 17.0 contributes to elevated risk.",
+        "shap": 0.07099301367998123,
+        "value": 17.0
       },
       {
-        "feature": "beh__clicks_roll2_std",
-        "text": "Clicks Roll2 Std = 77.8 contributes to elevated risk.",
-        "shap": 0.03810993209481239,
-        "value": 77.78174593052023
+        "feature": "eng__distinct_types_w",
+        "text": "Distinct Types W = 2.0 contributes to elevated risk.",
+        "shap": 0.04440487176179886,
+        "value": 2.0
+      }
+    ],
+    "protective": [
+      {
+        "feature": "acad__weighted_avg_score",
+        "text": "Weighted Avg Score is currently maintaining a protective buffer.",
+        "shap": -0.3827926218509674,
+        "value": 55.69285714285714
+      },
+      {
+        "feature": "acad__min_score",
+        "text": "Min Score is currently maintaining a protective buffer.",
+        "shap": -0.3822791874408722,
+        "value": 42.3
+      }
+    ],
+    "disclaimer": "Reasons represent statistical associations and risk indicators, not causal certainties. Teacher judgment is required."
+  },
+  "BBB_2013J_1182_w22": {
+    "risk": 0.027191301807761192,
+    "band": "Low",
+    "reasons": [
+      {
+        "feature": "ctx__week",
+        "text": "Week = 22.0 contributes to elevated risk.",
+        "shap": 0.07121444493532181,
+        "value": 22.0
+      },
+      {
+        "feature": "acad__weighted_avg_score",
+        "text": "Weighted Avg Score = 86.8 contributes to elevated risk.",
+        "shap": 0.06482470780611038,
+        "value": 86.82142857142857
+      },
+      {
+        "feature": "ctx__studied_credits",
+        "text": "Studied Credits = 180.0 contributes to elevated risk.",
+        "shap": 0.062084347009658813,
+        "value": 180.0
+      },
+      {
+        "feature": "acad__score_trend",
+        "text": "Assessment scores are falling (trend -25.8 points per assessment).",
+        "shap": 0.02167106606066227,
+        "value": -25.750000000000004
       }
     ],
     "protective": [
       {
         "feature": "eng__quiz_clicks_cum",
         "text": "Quiz Clicks Cum is currently maintaining a protective buffer.",
-        "shap": -1.1968238353729248,
-        "value": 208.0
+        "shap": -0.9768899083137512,
+        "value": 289.0
       },
       {
-        "feature": "acad__weighted_avg_score",
-        "text": "Weighted Avg Score is currently maintaining a protective buffer.",
-        "shap": -0.24869351089000702,
-        "value": 66.48181818181818
+        "feature": "acad__min_score",
+        "text": "Min Score is currently maintaining a protective buffer.",
+        "shap": -0.525704562664032,
+        "value": 48.5
       }
     ],
     "disclaimer": "Reasons represent statistical associations and risk indicators, not causal certainties. Teacher judgment is required."
   },
-  "BBB_2013B_1148_w30": {
-    "risk": 0.12890495359897614,
+  "BBB_2013B_1132_w31": {
+    "risk": 0.05963708832859993,
     "band": "High",
     "reasons": [
       {
-        "feature": "acad__avg_score",
-        "text": "Average assessment score is 55%.",
-        "shap": 0.5301904082298279,
-        "value": 55.025000000000006
+        "feature": "ctx__num_prev_attempts",
+        "text": "Num Prev Attempts = 0.0 contributes to elevated risk.",
+        "shap": 0.13507764041423798,
+        "value": 0.0
+      },
+      {
+        "feature": "acad__weighted_avg_score",
+        "text": "Weighted Avg Score = 79.5 contributes to elevated risk.",
+        "shap": 0.10284113883972168,
+        "value": 79.54
       },
       {
         "feature": "eng__peer_pct_clicks",
-        "text": "Peer Pct Clicks = 0.2 contributes to elevated risk.",
-        "shap": 0.11241129040718079,
-        "value": 0.25
+        "text": "Peer Pct Clicks = 0.3 contributes to elevated risk.",
+        "shap": 0.08913057297468185,
+        "value": 0.275
       },
       {
-        "feature": "acad__last_score",
-        "text": "Last Score = 42.3 contributes to elevated risk.",
-        "shap": 0.0772460550069809,
-        "value": 42.3
-      },
-      {
-        "feature": "ctx__registered_days_before_start",
-        "text": "Registered Days Before Start = 19.0 contributes to elevated risk.",
-        "shap": 0.04464581608772278,
-        "value": 19.0
+        "feature": "acad__is_banked_share",
+        "text": "Is Banked Share = 0.3 contributes to elevated risk.",
+        "shap": 0.07551456987857819,
+        "value": 0.3333333333333333
       }
     ],
     "protective": [
       {
         "feature": "ctx__week",
         "text": "Week is currently maintaining a protective buffer.",
-        "shap": -0.8016096353530884,
+        "shap": -0.9160900712013245,
+        "value": 31.0
+      },
+      {
+        "feature": "eng__quiz_clicks_cum",
+        "text": "Quiz Clicks Cum is currently maintaining a protective buffer.",
+        "shap": -0.5371056795120239,
+        "value": 199.0
+      }
+    ],
+    "disclaimer": "Reasons represent statistical associations and risk indicators, not causal certainties. Teacher judgment is required."
+  },
+  "BBB_2013B_1124_w3": {
+    "risk": 0.376067578792572,
+    "band": "High",
+    "reasons": [
+      {
+        "feature": "eng__quiz_clicks_cum",
+        "text": "Quiz Clicks Cum = 46.0 contributes to elevated risk.",
+        "shap": 0.18495287001132965,
+        "value": 46.0
+      },
+      {
+        "feature": "ctx__registered_days_before_start",
+        "text": "Registered Days Before Start = 18.0 contributes to elevated risk.",
+        "shap": 0.18351198732852936,
+        "value": 18.0
+      },
+      {
+        "feature": "acad__min_score",
+        "text": "Min Score = nan contributes to elevated risk.",
+        "shap": 0.10322317481040955,
+        "value": NaN
+      },
+      {
+        "feature": "acad__n_submitted",
+        "text": "N Submitted = 0.0 contributes to elevated risk.",
+        "shap": 0.06665804982185364,
+        "value": 0.0
+      }
+    ],
+    "protective": [
+      {
+        "feature": "eng__forum_clicks_cum",
+        "text": "Forum Clicks Cum is currently maintaining a protective buffer.",
+        "shap": -0.1575881689786911,
+        "value": 78.0
+      },
+      {
+        "feature": "beh__clicks_roll2_mean",
+        "text": "Clicks Roll2 Mean is currently maintaining a protective buffer.",
+        "shap": -0.1449374258518219,
+        "value": 80.0
+      }
+    ],
+    "disclaimer": "Reasons represent statistical associations and risk indicators, not causal certainties. Teacher judgment is required."
+  },
+  "BBB_2013B_1124_w14": {
+    "risk": 0.07636599987745285,
+    "band": "High",
+    "reasons": [
+      {
+        "feature": "ctx__registered_days_before_start",
+        "text": "Registered Days Before Start = 18.0 contributes to elevated risk.",
+        "shap": 0.17595598101615906,
+        "value": 18.0
+      },
+      {
+        "feature": "eng__peer_pct_clicks",
+        "text": "Peer Pct Clicks = 0.8 contributes to elevated risk.",
+        "shap": 0.07504831254482269,
+        "value": 0.7555555555555555
+      },
+      {
+        "feature": "ctx__week",
+        "text": "Week = 14.0 contributes to elevated risk.",
+        "shap": 0.07126694917678833,
+        "value": 14.0
+      },
+      {
+        "feature": "acad__pct_late",
+        "text": "Pct Late = 0.7 contributes to elevated risk.",
+        "shap": 0.04264945536851883,
+        "value": 0.6666666666666666
+      }
+    ],
+    "protective": [
+      {
+        "feature": "eng__quiz_clicks_cum",
+        "text": "Quiz Clicks Cum is currently maintaining a protective buffer.",
+        "shap": -0.8832463622093201,
+        "value": 208.0
+      },
+      {
+        "feature": "acad__min_score",
+        "text": "Min Score is currently maintaining a protective buffer.",
+        "shap": -0.25970926880836487,
+        "value": 61.7
+      }
+    ],
+    "disclaimer": "Reasons represent statistical associations and risk indicators, not causal certainties. Teacher judgment is required."
+  },
+  "BBB_2013B_1148_w30": {
+    "risk": 0.13977189362049103,
+    "band": "High",
+    "reasons": [
+      {
+        "feature": "acad__avg_score",
+        "text": "Average assessment score is 55%.",
+        "shap": 0.6581710577011108,
+        "value": 55.025000000000006
+      },
+      {
+        "feature": "eng__peer_pct_clicks",
+        "text": "Peer Pct Clicks = 0.2 contributes to elevated risk.",
+        "shap": 0.09902980178594589,
+        "value": 0.25
+      },
+      {
+        "feature": "acad__last_score",
+        "text": "Last Score = 42.3 contributes to elevated risk.",
+        "shap": 0.05233784765005112,
+        "value": 42.3
+      },
+      {
+        "feature": "acad__n_missed",
+        "text": "Missed 1 assessment(s) so far.",
+        "shap": 0.02860715426504612,
+        "value": 1.0
+      }
+    ],
+    "protective": [
+      {
+        "feature": "ctx__week",
+        "text": "Week is currently maintaining a protective buffer.",
+        "shap": -0.8473958969116211,
         "value": 30.0
       },
       {
         "feature": "acad__min_score",
         "text": "Min Score is currently maintaining a protective buffer.",
-        "shap": -0.3111112415790558,
+        "shap": -0.3756183087825775,
         "value": 42.3
       }
     ],
     "disclaimer": "Reasons represent statistical associations and risk indicators, not causal certainties. Teacher judgment is required."
   },
   "AAA_2013B_1045_w15": {
-    "risk": 0.20091412961483002,
+    "risk": 0.22272475063800812,
     "band": "High",
     "reasons": [
       {
         "feature": "eng__peer_pct_clicks",
         "text": "Peer Pct Clicks = 0.4 contributes to elevated risk.",
-        "shap": 0.20955604314804077,
+        "shap": 0.20380304753780365,
         "value": 0.37209302325581395
       },
       {
-        "feature": "acad__weighted_avg_score",
-        "text": "Weighted Avg Score = 91.3 contributes to elevated risk.",
-        "shap": 0.1026606336236,
-        "value": 91.27142857142857
+        "feature": "acad__last_score",
+        "text": "Last Score = 86.7 contributes to elevated risk.",
+        "shap": 0.09408511966466904,
+        "value": 86.7
+      },
+      {
+        "feature": "eng__quiz_clicks_cum",
+        "text": "Quiz Clicks Cum = 42.0 contributes to elevated risk.",
+        "shap": 0.08701665699481964,
+        "value": 42.0
       },
       {
         "feature": "ctx__week",
         "text": "Week = 15.0 contributes to elevated risk.",
-        "shap": 0.08872207254171371,
+        "shap": 0.07815136760473251,
         "value": 15.0
-      },
-      {
-        "feature": "acad__min_score",
-        "text": "Min Score = 86.7 contributes to elevated risk.",
-        "shap": 0.07056979089975357,
-        "value": 86.7
       }
     ],
     "protective": [
       {
         "feature": "ctx__registered_days_before_start",
         "text": "Registered Days Before Start is currently maintaining a protective buffer.",
-        "shap": -0.6600695252418518,
+        "shap": -0.7092217206954956,
         "value": 3.0
       },
       {
         "feature": "acad__score_drop_last",
         "text": "Score Drop Last is currently maintaining a protective buffer.",
-        "shap": -0.4502214789390564,
+        "shap": -0.4527605175971985,
         "value": -8.0
       }
     ],
     "disclaimer": "Reasons represent statistical associations and risk indicators, not causal certainties. Teacher judgment is required."
   },
   "BBB_2013B_1128_w17": {
-    "risk": 0.5122029781341553,
+    "risk": 0.5737453699111938,
     "band": "High",
     "reasons": [
       {
         "feature": "ctx__registered_days_before_start",
         "text": "Registered Days Before Start = 15.0 contributes to elevated risk.",
-        "shap": 0.2915186583995819,
+        "shap": 0.3686688542366028,
         "value": 15.0
       },
       {
         "feature": "eng__quiz_clicks_cum",
         "text": "Quiz Clicks Cum = 0.0 contributes to elevated risk.",
-        "shap": 0.2862511873245239,
+        "shap": 0.25979703664779663,
         "value": 0.0
       },
       {
-        "feature": "ctx__module_AAA",
-        "text": "Module Aaa = 0.0 contributes to elevated risk.",
-        "shap": 0.19214612245559692,
+        "feature": "eng__forum_clicks_cum",
+        "text": "Forum Clicks Cum = 0.0 contributes to elevated risk.",
+        "shap": 0.2191462516784668,
         "value": 0.0
       },
       {
         "feature": "beh__clicks_roll2_mean",
         "text": "Clicks Roll2 Mean = 0.0 contributes to elevated risk.",
-        "shap": 0.18310345709323883,
+        "shap": 0.2019474059343338,
         "value": 0.0
       }
     ],
@@ -1832,44 +1832,44 @@
       {
         "feature": "acad__n_submitted",
         "text": "N Submitted is currently maintaining a protective buffer.",
-        "shap": -0.290576696395874,
+        "shap": -0.34927836060523987,
         "value": 4.0
       },
       {
         "feature": "beh__first_activity_day",
         "text": "First Activity Day is currently maintaining a protective buffer.",
-        "shap": -0.2327035367488861,
+        "shap": -0.21673904359340668,
         "value": 240.0
       }
     ],
     "disclaimer": "Reasons represent statistical associations and risk indicators, not causal certainties. Teacher judgment is required."
   },
   "AAA_2013B_1045_w2": {
-    "risk": 0.5683091282844543,
+    "risk": 0.5245506167411804,
     "band": "High",
     "reasons": [
       {
         "feature": "eng__quiz_clicks_cum",
         "text": "Quiz Clicks Cum = 3.0 contributes to elevated risk.",
-        "shap": 0.43937021493911743,
+        "shap": 0.4292137026786804,
         "value": 3.0
       },
       {
         "feature": "eng__peer_pct_clicks",
         "text": "Peer Pct Clicks = 0.3 contributes to elevated risk.",
-        "shap": 0.19334518909454346,
+        "shap": 0.18382199108600616,
         "value": 0.26
       },
       {
         "feature": "eng__forum_clicks_cum",
         "text": "Forum Clicks Cum = 13.0 contributes to elevated risk.",
-        "shap": 0.16641166806221008,
+        "shap": 0.16818179190158844,
         "value": 13.0
       },
       {
         "feature": "acad__n_submitted",
         "text": "N Submitted = 0.0 contributes to elevated risk.",
-        "shap": 0.07690295577049255,
+        "shap": 0.08366889506578445,
         "value": 0.0
       }
     ],
@@ -1877,134 +1877,134 @@
       {
         "feature": "ctx__registered_days_before_start",
         "text": "Registered Days Before Start is currently maintaining a protective buffer.",
-        "shap": -0.5213258266448975,
+        "shap": -0.6008133888244629,
         "value": 3.0
       },
       {
         "feature": "ctx__num_prev_attempts",
         "text": "Num Prev Attempts is currently maintaining a protective buffer.",
-        "shap": -0.0810944214463234,
+        "shap": -0.13764841854572296,
         "value": 2.0
       }
     ],
     "disclaimer": "Reasons represent statistical associations and risk indicators, not causal certainties. Teacher judgment is required."
   },
   "BBB_2013J_1165_w25": {
-    "risk": 0.06770193576812744,
-    "band": "High",
+    "risk": 0.05556575208902359,
+    "band": "Low",
     "reasons": [
       {
         "feature": "ctx__registered_days_before_start",
         "text": "Registered Days Before Start = 18.0 contributes to elevated risk.",
-        "shap": 0.06822635233402252,
+        "shap": 0.1068163588643074,
         "value": 18.0
       },
       {
         "feature": "ctx__studied_credits",
         "text": "Studied Credits = 180.0 contributes to elevated risk.",
-        "shap": 0.049632478505373,
+        "shap": 0.056299448013305664,
         "value": 180.0
+      },
+      {
+        "feature": "beh__clicks_roll4_std",
+        "text": "Clicks Roll4 Std = 44.0 contributes to elevated risk.",
+        "shap": 0.027215169742703438,
+        "value": 43.96494815949027
       },
       {
         "feature": "acad__submission_rate",
         "text": "Submitted only 60% of assessments due so far.",
-        "shap": 0.03415989503264427,
+        "shap": 0.020261697471141815,
         "value": 0.6
-      },
-      {
-        "feature": "eng__peer_z_submission_rate",
-        "text": "Peer Z Submission Rate = 0.1 contributes to elevated risk.",
-        "shap": 0.022603223100304604,
-        "value": 0.10808571375208338
       }
     ],
     "protective": [
       {
         "feature": "eng__quiz_clicks_cum",
         "text": "Quiz Clicks Cum is currently maintaining a protective buffer.",
-        "shap": -0.6626816987991333,
+        "shap": -0.5686991214752197,
         "value": 168.0
       },
       {
-        "feature": "acad__score_drop_last",
-        "text": "Score Drop Last is currently maintaining a protective buffer.",
-        "shap": -0.49047353863716125,
-        "value": 24.0
+        "feature": "acad__score_trend",
+        "text": "Score Trend is currently maintaining a protective buffer.",
+        "shap": -0.2899888753890991,
+        "value": 17.150000000000002
       }
     ],
     "disclaimer": "Reasons represent statistical associations and risk indicators, not causal certainties. Teacher judgment is required."
   },
   "BBB_2013B_1115_w10": {
-    "risk": 0.12984149158000946,
+    "risk": 0.10747332870960236,
     "band": "High",
     "reasons": [
       {
         "feature": "ctx__registered_days_before_start",
         "text": "Registered Days Before Start = 17.0 contributes to elevated risk.",
-        "shap": 0.23101139068603516,
+        "shap": 0.2368840128183365,
         "value": 17.0
       },
       {
         "feature": "beh__first_activity_day",
         "text": "First Activity Day = 0.0 contributes to elevated risk.",
-        "shap": 0.09794490784406662,
+        "shap": 0.12334544956684113,
         "value": 0.0
       },
       {
         "feature": "ctx__week",
         "text": "Week = 10.0 contributes to elevated risk.",
-        "shap": 0.09423650801181793,
+        "shap": 0.08775968849658966,
         "value": 10.0
       },
       {
-        "feature": "dna__drift_beh",
-        "text": "Drift Beh = 0.6 contributes to elevated risk.",
-        "shap": 0.02432621642947197,
-        "value": 0.564800328688785
+        "feature": "ctx__num_prev_attempts",
+        "text": "Num Prev Attempts = 0.0 contributes to elevated risk.",
+        "shap": 0.036806195974349976,
+        "value": 0.0
       }
     ],
     "protective": [
       {
         "feature": "eng__quiz_clicks_cum",
         "text": "Quiz Clicks Cum is currently maintaining a protective buffer.",
-        "shap": -0.5839606523513794,
+        "shap": -0.5167824029922485,
         "value": 148.0
       },
       {
-        "feature": "acad__weighted_avg_score",
-        "text": "Weighted Avg Score is currently maintaining a protective buffer.",
-        "shap": -0.32895326614379883,
-        "value": 69.86363636363636
+        "feature": "acad__min_score",
+        "text": "Min Score is currently maintaining a protective buffer.",
+        "shap": -0.3812997341156006,
+        "value": 49.5
       }
     ],
     "disclaimer": "Reasons represent statistical associations and risk indicators, not causal certainties. Teacher judgment is required."
   },
   "AAA_2013J_1065_w32": {
-    "risk": 0.009138348512351513,
+    "risk": 0.00919171329587698,
     "band": "Low",
     "reasons": [
       {
         "feature": "ctx__num_prev_attempts",
         "text": "Num Prev Attempts = 2.0 contributes to elevated risk.",
-        "shap": 0.11999987810850143,
+        "shap": 0.1432138979434967,
         "value": 2.0
-      },
-      {
-        "feature": "acad__weighted_avg_score",
-        "text": "Weighted Avg Score = 83.9 contributes to elevated risk.",
-        "shap": 0.10397109389305115,
-        "value": 83.89444444444445
       },
       {
         "feature": "beh__first_activity_day",
         "text": "First Activity Day = 0.0 contributes to elevated risk.",
-        "shap": 0.08651728183031082,
+        "shap": 0.08015937358140945,
         "value": 0.0
+      },
+      {
+        "feature": "acad__weighted_avg_score",
+        "text": "Weighted Avg Score = 83.9 contributes to elevated risk.",
+        "shap": 0.07561516761779785,
+        "value": 83.89444444444445
       },
       {
         "feature": "ctx__module_AAA",
         "text": "Module Aaa = 1.0 contributes to elevated risk.",
-        "shap": 0.02158167213201523,
+        "shap": 0.020126132294535637,
         "value": 1.0
       }
     ],
@@ -2012,239 +2012,239 @@
       {
         "feature": "eng__peer_pct_clicks",
         "text": "Peer Pct Clicks is currently maintaining a protective buffer.",
-        "shap": -1.0550265312194824,
+        "shap": -1.1785459518432617,
         "value": 0.967741935483871
       },
       {
-        "feature": "eng__quiz_clicks_cum",
-        "text": "Quiz Clicks Cum is currently maintaining a protective buffer.",
-        "shap": -0.8862399458885193,
-        "value": 685.0
+        "feature": "ctx__registered_days_before_start",
+        "text": "Registered Days Before Start is currently maintaining a protective buffer.",
+        "shap": -0.9059889316558838,
+        "value": 30.0
       }
     ],
     "disclaimer": "Reasons represent statistical associations and risk indicators, not causal certainties. Teacher judgment is required."
   },
   "BBB_2013J_1182_w11": {
-    "risk": 0.09441567212343216,
+    "risk": 0.1056264266371727,
     "band": "High",
     "reasons": [
       {
         "feature": "acad__weighted_avg_score",
         "text": "Weighted Avg Score = 86.8 contributes to elevated risk.",
-        "shap": 0.1198248416185379,
+        "shap": 0.08290012180805206,
         "value": 86.82142857142857
-      },
-      {
-        "feature": "acad__avg_score",
-        "text": "Average assessment score is 85%.",
-        "shap": 0.06845550984144211,
-        "value": 85.25
       },
       {
         "feature": "ctx__studied_credits",
         "text": "Studied Credits = 180.0 contributes to elevated risk.",
-        "shap": 0.054529719054698944,
+        "shap": 0.06530288606882095,
         "value": 180.0
       },
       {
         "feature": "ctx__week",
         "text": "Week = 11.0 contributes to elevated risk.",
-        "shap": 0.05320397764444351,
+        "shap": 0.04706135392189026,
         "value": 11.0
+      },
+      {
+        "feature": "acad__score_trend",
+        "text": "Assessment scores are falling (trend -25.8 points per assessment).",
+        "shap": 0.04356465861201286,
+        "value": -25.750000000000004
       }
     ],
     "protective": [
       {
         "feature": "acad__min_score",
         "text": "Min Score is currently maintaining a protective buffer.",
-        "shap": -0.5373014807701111,
+        "shap": -0.49374544620513916,
         "value": 48.5
       },
       {
-        "feature": "eng__peer_z_submission_rate",
-        "text": "Peer Z Submission Rate is currently maintaining a protective buffer.",
-        "shap": -0.2981526851654053,
-        "value": 1.3994046353122223
+        "feature": "beh__clicks_roll4_mean",
+        "text": "Clicks Roll4 Mean is currently maintaining a protective buffer.",
+        "shap": -0.29354122281074524,
+        "value": 85.0
       }
     ],
     "disclaimer": "Reasons represent statistical associations and risk indicators, not causal certainties. Teacher judgment is required."
   },
   "AAA_2013J_1067_w12": {
-    "risk": 0.502383291721344,
+    "risk": 0.36068445444107056,
     "band": "High",
     "reasons": [
       {
         "feature": "eng__quiz_clicks_cum",
         "text": "Quiz Clicks Cum = 0.0 contributes to elevated risk.",
-        "shap": 0.49196499586105347,
+        "shap": 0.43010959029197693,
+        "value": 0.0
+      },
+      {
+        "feature": "eng__forum_clicks_cum",
+        "text": "Forum Clicks Cum = 0.0 contributes to elevated risk.",
+        "shap": 0.2325586974620819,
         "value": 0.0
       },
       {
         "feature": "ctx__registered_days_before_start",
         "text": "Registered Days Before Start = 7.0 contributes to elevated risk.",
-        "shap": 0.33640256524086,
+        "shap": 0.20024536550045013,
         "value": 7.0
       },
       {
         "feature": "acad__n_submitted",
         "text": "N Submitted = 1.0 contributes to elevated risk.",
-        "shap": 0.19886647164821625,
+        "shap": 0.19166232645511627,
         "value": 1.0
-      },
-      {
-        "feature": "beh__clicks_roll2_mean",
-        "text": "Clicks Roll2 Mean = 0.0 contributes to elevated risk.",
-        "shap": 0.12626796960830688,
-        "value": 0.0
       }
     ],
     "protective": [
       {
         "feature": "beh__first_activity_day",
         "text": "First Activity Day is currently maintaining a protective buffer.",
-        "shap": -0.6049523949623108,
+        "shap": -0.7355973124504089,
         "value": 240.0
       },
       {
         "feature": "ctx__module_AAA",
         "text": "Module Aaa is currently maintaining a protective buffer.",
-        "shap": -0.5140860080718994,
+        "shap": -0.5289372205734253,
         "value": 1.0
       }
     ],
     "disclaimer": "Reasons represent statistical associations and risk indicators, not causal certainties. Teacher judgment is required."
   },
   "AAA_2013B_1016_w32": {
-    "risk": 0.012086172588169575,
+    "risk": 0.01630496419966221,
     "band": "Low",
     "reasons": [
       {
-        "feature": "eng__peer_pct_clicks",
-        "text": "Peer Pct Clicks = 0.9 contributes to elevated risk.",
-        "shap": 0.19821932911872864,
-        "value": 0.8571428571428571
-      },
-      {
         "feature": "beh__first_activity_day",
         "text": "First Activity Day = 0.0 contributes to elevated risk.",
-        "shap": 0.11113323271274567,
+        "shap": 0.1614069640636444,
         "value": 0.0
       },
       {
         "feature": "ctx__num_prev_attempts",
         "text": "Num Prev Attempts = 0.0 contributes to elevated risk.",
-        "shap": 0.09242507070302963,
+        "shap": 0.09927716106176376,
         "value": 0.0
       },
       {
-        "feature": "dna__drift_beh",
-        "text": "Drift Beh = 0.9 contributes to elevated risk.",
-        "shap": 0.05391741544008255,
-        "value": 0.8536333023893874
+        "feature": "eng__peer_pct_clicks",
+        "text": "Peer Pct Clicks = 0.9 contributes to elevated risk.",
+        "shap": 0.09840842336416245,
+        "value": 0.8571428571428571
+      },
+      {
+        "feature": "ctx__module_AAA",
+        "text": "Module Aaa = 1.0 contributes to elevated risk.",
+        "shap": 0.04235808178782463,
+        "value": 1.0
       }
     ],
     "protective": [
       {
         "feature": "eng__quiz_clicks_cum",
         "text": "Quiz Clicks Cum is currently maintaining a protective buffer.",
-        "shap": -0.9490147829055786,
+        "shap": -0.8550472855567932,
         "value": 331.0
       },
       {
         "feature": "ctx__week",
         "text": "Week is currently maintaining a protective buffer.",
-        "shap": -0.664679765701294,
+        "shap": -0.637028157711029,
         "value": 32.0
       }
     ],
     "disclaimer": "Reasons represent statistical associations and risk indicators, not causal certainties. Teacher judgment is required."
   },
   "BBB_2013B_1148_w15": {
-    "risk": 0.1533602625131607,
+    "risk": 0.16974684596061707,
     "band": "High",
     "reasons": [
       {
         "feature": "acad__avg_score",
         "text": "Average assessment score is 55%.",
-        "shap": 0.2503385841846466,
+        "shap": 0.3571283519268036,
         "value": 55.025000000000006
       },
       {
         "feature": "eng__peer_pct_clicks",
         "text": "Peer Pct Clicks = 0.3 contributes to elevated risk.",
-        "shap": 0.14836236834526062,
+        "shap": 0.12704581022262573,
         "value": 0.26666666666666666
       },
       {
         "feature": "ctx__week",
         "text": "Week = 15.0 contributes to elevated risk.",
-        "shap": 0.08805809915065765,
+        "shap": 0.07954289019107819,
         "value": 15.0
       },
       {
-        "feature": "ctx__registered_days_before_start",
-        "text": "Registered Days Before Start = 19.0 contributes to elevated risk.",
-        "shap": 0.06450757384300232,
-        "value": 19.0
+        "feature": "eng__distinct_types_w",
+        "text": "Distinct Types W = 2.0 contributes to elevated risk.",
+        "shap": 0.04440487176179886,
+        "value": 2.0
       }
     ],
     "protective": [
       {
         "feature": "acad__weighted_avg_score",
         "text": "Weighted Avg Score is currently maintaining a protective buffer.",
-        "shap": -0.6266060471534729,
+        "shap": -0.5587795972824097,
         "value": 55.69285714285714
       },
       {
         "feature": "acad__min_score",
         "text": "Min Score is currently maintaining a protective buffer.",
-        "shap": -0.3306589722633362,
+        "shap": -0.39480096101760864,
         "value": 42.3
       }
     ],
     "disclaimer": "Reasons represent statistical associations and risk indicators, not causal certainties. Teacher judgment is required."
   },
   "AAA_2013J_1093_w20": {
-    "risk": 0.12752556800842285,
+    "risk": 0.1038181483745575,
     "band": "High",
     "reasons": [
       {
+        "feature": "acad__avg_score",
+        "text": "Average assessment score is 46%.",
+        "shap": 0.13873393833637238,
+        "value": 45.95
+      },
+      {
         "feature": "acad__last_score",
         "text": "Last Score = 55.3 contributes to elevated risk.",
-        "shap": 0.119175486266613,
+        "shap": 0.11691068857908249,
         "value": 55.3
       },
       {
         "feature": "ctx__studied_credits",
         "text": "Studied Credits = 180.0 contributes to elevated risk.",
-        "shap": 0.09015890210866928,
+        "shap": 0.11370760947465897,
         "value": 180.0
       },
       {
         "feature": "eng__peer_pct_clicks",
         "text": "Peer Pct Clicks = 0.4 contributes to elevated risk.",
-        "shap": 0.08615773171186447,
+        "shap": 0.09603402018547058,
         "value": 0.40476190476190477
-      },
-      {
-        "feature": "ctx__week",
-        "text": "Week = 20.0 contributes to elevated risk.",
-        "shap": 0.0841301903128624,
-        "value": 20.0
       }
     ],
     "protective": [
       {
-        "feature": "acad__weighted_avg_score",
-        "text": "Weighted Avg Score is currently maintaining a protective buffer.",
-        "shap": -0.8798384070396423,
-        "value": 45.95
-      },
-      {
         "feature": "beh__first_activity_day",
         "text": "First Activity Day is currently maintaining a protective buffer.",
-        "shap": -0.8008576035499573,
+        "shap": -1.0069290399551392,
         "value": 13.0
+      },
+      {
+        "feature": "acad__weighted_avg_score",
+        "text": "Weighted Avg Score is currently maintaining a protective buffer.",
+        "shap": -0.7421600818634033,
+        "value": 45.95
       }
     ],
     "disclaimer": "Reasons represent statistical associations and risk indicators, not causal certainties. Teacher judgment is required."

@@ -30,7 +30,7 @@ def make_splits(df: pd.DataFrame, cfg: Any, seed: int = 42) -> dict[str, list[st
     student_ids = enrol["id_student"].values
     y = enrol["y_eventual"].values
 
-    rng = np.random.default_rng(seed)
+    np.random.default_rng(seed)
 
     test_size = cfg.splits.test_size
     val_size = cfg.splits.val_size

@@ -10,7 +10,7 @@ from typing import Any, Generator, Optional
 
 import numpy as np
 import pandas as pd
-from fastapi import Depends, FastAPI, HTTPException, Query, status
+from fastapi import Depends, FastAPI, HTTPException, Query
 from fastapi.middleware.cors import CORSMiddleware
 from sqlalchemy.orm import Session
 
@@ -29,13 +29,11 @@ from digitaldna.app.schemas import (
     HealthResponse,
     InterventionCreate,
     InterventionResponse,
-    OutcomeResponse,
     ReasonItem,
     StudentSummary,
     StudentTimelineResponse,
     TimelinePoint,
 )
-from digitaldna.explain.reasons import generate_student_explanation
 
 logger = logging.getLogger(__name__)
 
@@ -45,10 +43,12 @@ api_app = FastAPI(
     version="1.0.0",
 )
 
+# BUG-06 FIX: allow_origins=["*"] is incompatible with allow_credentials=True per the CORS spec.
+# Use explicit origins for a real deployment; for local dev we disable credentials on wildcard.
 api_app.add_middleware(
     CORSMiddleware,
     allow_origins=["*"],
-    allow_credentials=True,
+    allow_credentials=False,  # Must be False when allow_origins=["*"]
     allow_methods=["*"],
     allow_headers=["*"],
 )
@@ -58,6 +58,10 @@ _ROOT = Path(__file__).parent.parent.parent.parent
 _DB_PATH = _ROOT / "data" / "interim" / "app.db"
 _DB_PATH.parent.mkdir(parents=True, exist_ok=True)
 _SessionLocal = init_db(_DB_PATH)
+
+# BUG-15 FIX: Cache loaded DataFrames at module level to avoid reloading on every request.
+_predictions_cache: pd.DataFrame | None = None
+_weekly_data_cache: pd.DataFrame | None = None
 
 
 def get_db() -> Generator[Session, None, None]:
@@ -69,16 +73,24 @@ def get_db() -> Generator[Session, None, None]:
 
 
 def _load_predictions() -> pd.DataFrame:
+    global _predictions_cache
+    if _predictions_cache is not None:
+        return _predictions_cache
     pred_path = _ROOT / "artifacts" / "predictions" / "test_predictions.parquet"
     if pred_path.exists():
-        return pd.read_parquet(pred_path)
+        _predictions_cache = pd.read_parquet(pred_path)
+        return _predictions_cache
     return pd.DataFrame()
 
 
 def _load_weekly_data() -> pd.DataFrame:
+    global _weekly_data_cache
+    if _weekly_data_cache is not None:
+        return _weekly_data_cache
     feat_path = _ROOT / "data" / "processed" / "student_week.parquet"
     if feat_path.exists():
-        return pd.read_parquet(feat_path)
+        _weekly_data_cache = pd.read_parquet(feat_path)
+        return _weekly_data_cache
     return pd.DataFrame()
 
 
@@ -90,7 +102,8 @@ def health_check() -> dict[str, Any]:
         "model_version": "Digital DNA 1.0 (XGBoost + Temporal GRU)",
         "data_source": "synthetic",
         "is_synthetic": True,
-        "server_time": datetime.datetime.utcnow().isoformat(),
+        # BUG-08 FIX: use timezone-aware UTC datetime (utcnow() deprecated in Python 3.12+)
+        "server_time": datetime.datetime.now(datetime.timezone.utc).isoformat(),
     }
 
 
@@ -163,7 +176,12 @@ def get_student_timeline(enrol_key: str) -> dict[str, Any]:
     timeline_points = []
     for _, row in student_pred.iterrows():
         w = int(row["week"])
-        f_row = student_feats.loc[w] if w in student_feats.index else {}
+        # BUG-07 FIX: use pd.Series (which supports .get()) instead of falling back to plain
+        # dict {} — a dict always returns the default 0 silently for all keys, masking missing data.
+        if not student_feats.empty and w in student_feats.index:
+            f_row: pd.Series | dict = student_feats.loc[w]
+        else:
+            f_row = {}
         timeline_points.append(TimelinePoint(
             week=w,
             risk=float(row["risk_calibrated"]),

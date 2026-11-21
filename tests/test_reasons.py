@@ -1,8 +1,7 @@
 """Test reason code generation templates and safety (Section 11.2 & 15)."""
 
-import pytest
 
-from digitaldna.explain.reasons import render_reason, render_protective
+from digitaldna.explain.reasons import render_protective, render_reason
 
 
 def test_reason_templates_render():

@@ -3,8 +3,9 @@
 from __future__ import annotations
 
 from pathlib import Path
-import streamlit as st
+
 import pandas as pd
+import streamlit as st
 
 from digitaldna.app.db import AlertRecord, init_db
 

@@ -132,6 +132,8 @@ def _add_peer_features(df: pd.DataFrame) -> pd.DataFrame:
     """Add peer z-score and percentile features."""
     # eng__peer_z_clicks: z-score of beh__clicks_w vs same (presentation, week) peers
     peer_stats = df.groupby(["code_module", "code_presentation", "week"])["beh__clicks_w"].agg(["mean", "std"])
+    # BUG-12 FIX: Use consistent std floor of 1.0 for clicks z-score (same as submission rate
+    # peer z-score below uses 0.01). Using 1.0 here keeps click z-scores on a comparable scale.
     peer_stats["std"] = peer_stats["std"].fillna(0).clip(lower=1.0)
     peer_stats = peer_stats.reset_index()
 
@@ -149,7 +151,9 @@ def _add_peer_features(df: pd.DataFrame) -> pd.DataFrame:
     # eng__peer_z_submission_rate: z-score of acad__submission_rate
     if "acad__submission_rate" in df.columns:
         sub_stats = df.groupby(["code_module", "code_presentation", "week"])["acad__submission_rate"].agg(["mean", "std"])
-        sub_stats["std"] = sub_stats["std"].fillna(0).clip(lower=0.01)
+        # BUG-12 FIX: Align std floor to 1.0 (same as clicks) for consistent z-score scale.
+        # Previous value of 0.01 produced submission-rate z-scores on a much larger scale than click z-scores.
+        sub_stats["std"] = sub_stats["std"].fillna(0).clip(lower=1.0)
         sub_stats = sub_stats.reset_index()
         df = df.merge(sub_stats.rename(columns={"mean": "_peer_sub_mean", "std": "_peer_sub_std"}),
                       on=["code_module", "code_presentation", "week"], how="left")

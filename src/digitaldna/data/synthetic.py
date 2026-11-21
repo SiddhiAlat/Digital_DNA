@@ -169,7 +169,7 @@ def _make_assessments(courses: pd.DataFrame, rng: np.random.Generator) -> tuple[
     ass_id = 1
 
     for _, row in courses.iterrows():
-        m, p, length = row["code_module"], row["code_presentation"], row["module_presentation_length"]
+        m, p, _length = row["code_module"], row["code_presentation"], row["module_presentation_length"]
         key = (m, p)
         ass_map[key] = []
 

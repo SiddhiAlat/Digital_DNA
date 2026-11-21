@@ -1,4 +1,10 @@
-"""Sequence Dataset for DigitalDNANet with padded sequences and masking (Section 8.2)."""
+"""Sequence Dataset for DigitalDNANet with padded sequences and masking (Section 8.2).
+
+BUG-14 NOTE: All padded tensors are pre-allocated and stored in self.samples in RAM.
+For synthetic data (~3k students × 39 weeks × ~50 features) this is ~90 MB, which is fine.
+For real OULAD (~32k students), memory usage approaches 1–2 GB — monitor carefully.
+A production fix would use memory-mapped arrays (numpy memmap) or lazy per-batch loading.
+"""
 
 from __future__ import annotations
 
@@ -69,7 +75,7 @@ class StudentSequenceDataset(Dataset):
         # Group into tensors
         self.samples = []
         for key, grp in sub_df.groupby("enrol_key", sort=False):
-            t_steps = len(grp)
+            len(grp)
             weeks = grp["week"].values.astype(int)
 
             # Initialize padded arrays

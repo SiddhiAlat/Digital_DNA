@@ -2,9 +2,8 @@
 
 import numpy as np
 import pandas as pd
-import pytest
 
-from digitaldna.models.alerts import first_alert_week, select_threshold
+from digitaldna.models.alerts import first_alert_week
 
 
 def test_first_alert_consecutive_rule():

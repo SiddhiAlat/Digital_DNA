@@ -2,7 +2,6 @@
 
 import numpy as np
 import pandas as pd
-import pytest
 
 from digitaldna.evaluation.earliness import compute_earliness_metrics
 

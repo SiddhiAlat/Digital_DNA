@@ -1,6 +1,5 @@
 """Test FastAPI REST endpoints (Section 12.3 & 15)."""
 
-import pytest
 from fastapi.testclient import TestClient
 
 from digitaldna.app.api import api_app
@@ -33,7 +32,7 @@ def test_api_intervention_flow():
     assert data["enrol_key"] == "AAA_2013B_9999"
     assert "intervention_id" in data
 
-    get_resp = client.get(f"/interventions?enrol_key=AAA_2013B_9999")
+    get_resp = client.get("/interventions?enrol_key=AAA_2013B_9999")
     assert get_resp.status_code == 200
     records = get_resp.json()
     assert len(records) >= 1

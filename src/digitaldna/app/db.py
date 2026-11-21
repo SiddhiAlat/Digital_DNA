@@ -4,12 +4,16 @@ from __future__ import annotations
 
 import datetime
 from pathlib import Path
-from typing import Generator
 
 from sqlalchemy import Boolean, Column, DateTime, Float, ForeignKey, Integer, String, Text, create_engine
-from sqlalchemy.orm import declarative_base, relationship, sessionmaker, Session
+from sqlalchemy.orm import declarative_base, relationship, sessionmaker
 
 Base = declarative_base()
+
+# BUG-08 FIX: Use timezone-aware UTC datetime factory instead of deprecated utcnow().
+def _utcnow() -> datetime.datetime:
+    """Return current UTC time as a timezone-aware datetime (Python 3.12+ safe)."""
+    return datetime.datetime.now(datetime.timezone.utc)
 
 
 class StudentCache(Base):
@@ -31,7 +35,7 @@ class AlertRecord(Base):
     risk_at_alert = Column(Float, nullable=False)
     severity = Column(String(16), nullable=False)  # 'Low', 'Medium', 'High'
     status = Column(String(16), default="open")  # 'open', 'reviewed', 'closed'
-    created_at = Column(DateTime, default=datetime.datetime.utcnow)
+    created_at = Column(DateTime, default=_utcnow)
 
 
 class InterventionRecord(Base):
@@ -44,7 +48,7 @@ class InterventionRecord(Base):
     action_type = Column(String(32), nullable=False)  # 'email', 'mentor_call', 'tutor_meeting', 'resource_referral', 'counselling_referral', 'other'
     notes = Column(Text, nullable=True)
     follow_up_week = Column(Integer, nullable=True)
-    created_at = Column(DateTime, default=datetime.datetime.utcnow)
+    created_at = Column(DateTime, default=_utcnow)
 
     outcomes = relationship("OutcomeRecord", back_populates="intervention", cascade="all, delete-orphan")
 
@@ -67,7 +71,7 @@ class AuditLogRecord(Base):
     __tablename__ = "audit_log"
 
     id = Column(Integer, primary_key=True, autoincrement=True)
-    ts = Column(DateTime, default=datetime.datetime.utcnow)
+    ts = Column(DateTime, default=_utcnow)
     teacher_id = Column(String(64), nullable=False)
     event = Column(String(64), nullable=False)
     enrol_key = Column(String(64), nullable=True)

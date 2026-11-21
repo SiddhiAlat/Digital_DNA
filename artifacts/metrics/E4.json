@@ -74,7 +74,7 @@
       "high": 0.619395706190061
     }
   },
-  "training_time_sec": 1.8649189472198486,
+  "training_time_sec": 1.287074327468872,
   "feature_cols": [
     "acad__avg_lateness_days",
     "acad__avg_score",

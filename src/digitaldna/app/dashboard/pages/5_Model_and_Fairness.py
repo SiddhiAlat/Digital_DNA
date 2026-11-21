@@ -4,10 +4,10 @@ from __future__ import annotations
 
 import json
 from pathlib import Path
-import streamlit as st
+
 import pandas as pd
 import plotly.express as px
-import plotly.graph_objects as go
+import streamlit as st
 
 st.set_page_config(page_title="Model & Fairness Audit | Digital DNA", page_icon="📈", layout="wide")
 
@@ -39,12 +39,12 @@ tab1, tab2, tab3, tab4 = st.tabs(["🔬 Ablation Study", "⏱️ Earliness & Tim
 with tab1:
     st.subheader("RQ1 & RQ3: Signal Group Ablation Analysis")
     st.markdown("""
-    Comparing single-signal models against pairs and multimodal fusion.  
+    Comparing single-signal models against pairs and multimodal fusion.
     **Hypothesis H1:** Fusing Academic + Behavioural + Engagement signals outperforms the single best modality by ≥ 3 PR-AUC points.
     """)
     if not t2_df.empty:
         st.dataframe(t2_df, use_container_width=True)
-        
+
         fig = px.bar(
             t2_df,
             x="Exp",
@@ -85,7 +85,7 @@ with tab3:
     """)
     if not t5_df.empty:
         st.dataframe(t5_df, use_container_width=True)
-        
+
         # Disparity bar chart
         fig_fair = px.bar(
             t5_df,
@@ -115,7 +115,7 @@ with tab4:
     metrics_path = ROOT / "digital-dna" / "artifacts" / "metrics" / "E7.json"
     if not metrics_path.exists():
         metrics_path = ROOT / "artifacts" / "metrics" / "E7.json"
-    
+
     if metrics_path.exists():
         with open(metrics_path) as f:
             e7 = json.load(f)

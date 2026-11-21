@@ -12,9 +12,9 @@ import joblib
 import numpy as np
 import pandas as pd
 from sklearn.dummy import DummyClassifier
+from sklearn.ensemble import RandomForestClassifier
 from sklearn.impute import SimpleImputer
 from sklearn.linear_model import LogisticRegression
-from sklearn.ensemble import RandomForestClassifier
 from sklearn.pipeline import Pipeline
 from sklearn.preprocessing import StandardScaler
 from xgboost import XGBClassifier
@@ -30,7 +30,7 @@ logger = logging.getLogger(__name__)
 def select_feature_columns(df: pd.DataFrame, feature_set: str, include_protected: bool = False) -> list[str]:
     """Select feature columns matching feature_set."""
     all_cols = list(df.columns)
-    
+
     # Exclude forbidden / leakage / target / key columns
     forbidden = {
         "final_result", "date_unregistration", "withdraw_day", "weeks_to_withdrawal",
@@ -39,9 +39,9 @@ def select_feature_columns(df: pd.DataFrame, feature_set: str, include_protected
         "_idx", "_z_acad", "_z_beh", "_z_eng", "clicks_w", "active_days_raw",
         "forum", "quiz", "content", "live", "nav", "other",
     }
-    
+
     candidates = [c for c in all_cols if c not in forbidden and not c.startswith("_")]
-    
+
     if feature_set == "acad":
         selected = [c for c in candidates if c.startswith("acad__") or c == "ctx__week"]
     elif feature_set == "beh":
@@ -59,8 +59,12 @@ def select_feature_columns(df: pd.DataFrame, feature_set: str, include_protected
     elif feature_set == "all_protected":
         selected = [c for c in candidates if c.startswith(("acad__", "beh__", "eng__", "ctx__", "dna__", "audit_"))]
     else:
-        # Fallback to all candidate feature columns
-        selected = [c for c in candidates if not c.startswith("audit_") or include_protected]
+        # BUG-16 FIX: raise ValueError for unknown feature_set strings instead of silently
+        # falling through to an ambiguous default selection.
+        raise ValueError(
+            f"Unknown feature_set '{feature_set}'. Valid options: "
+            "'acad', 'beh', 'eng', 'acad_beh', 'beh_eng', 'fusion', 'all', 'dna', 'all_protected'."
+        )
 
     if not include_protected and feature_set != "all_protected":
         selected = [c for c in selected if not c.startswith("audit_")]
@@ -240,11 +244,11 @@ def train_baseline(
             test_pred_df = test_df[["code_module", "code_presentation", "id_student", "week", "y_eventual", "y_h4"]].copy()
             test_pred_df["enrol_key"] = test_df["enrol_key"]
             test_pred_df["risk_raw"] = test_probs
-            
+
             # Simple probability calibration (isotonic or clip)
             from digitaldna.models.calibrate import calibrate_probabilities
             test_pred_df["risk_calibrated"] = calibrate_probabilities(val_probs, y_val.values, test_probs)
-            
+
             # Severity band (operational threshold floor of 0.50)
             tau_band = max(float(tau), 0.50)
             test_pred_df["band"] = np.where(

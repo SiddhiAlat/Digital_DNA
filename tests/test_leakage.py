@@ -1,8 +1,6 @@
 """Test data leakage prevention rules (Section 6.4 & 15)."""
 
-import numpy as np
 import pandas as pd
-import pytest
 
 from digitaldna.models.baselines import select_feature_columns
 
@@ -13,7 +11,7 @@ def test_no_forbidden_columns_in_model_matrices():
         "final_result", "date_unregistration", "withdraw_day", "weeks_to_withdrawal",
         "y_eventual", "y_h4"
     ]
-    
+
     mock_df = pd.DataFrame({
         "acad__avg_score": [70.0],
         "beh__clicks_w": [15.0],

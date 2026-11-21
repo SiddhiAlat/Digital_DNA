@@ -62,19 +62,19 @@ def compute_academic_features(
     for (m, p, sid), enrol_group in df.groupby(enrol_keys, sort=False):
         mp_ass = ass_by_mp.get((m, p), [])
         st_subs = subs_by_enrol.get((m, p, int(sid)), [])
-        
+
         # Submissions map by id_assessment for fast lookup
         subs_map = {s["id_assessment"]: s for s in st_subs}
 
         for week, idx in zip(enrol_group["week"], enrol_group.index):
             as_of_day = 7 * (int(week) + 1)
-            
+
             # Assessments due so far
             due = [a for a in mp_ass if a["date"] < as_of_day]
             n_due = len(due)
-            
+
             feats = {"_idx": idx, "acad__n_due": float(n_due)}
-            
+
             if n_due == 0:
                 feats["acad__no_assessment_yet"] = 1.0
                 feats["acad__n_submitted"] = 0.0
@@ -94,7 +94,7 @@ def compute_academic_features(
                 continue
 
             feats["acad__no_assessment_yet"] = 0.0
-            
+
             # Submissions submitted before as_of_day for due assessments
             submitted_ass = []
             for a in due:
@@ -151,7 +151,7 @@ def compute_academic_features(
             # Lateness
             latenesses = [max(0.0, sub["date_submitted"] - a["date"]) for a, sub in submitted_ass]
             feats["acad__avg_lateness_days"] = float(np.mean(latenesses)) if latenesses else 0.0
-            feats["acad__pct_late"] = float(sum(l > 0 for l in latenesses) / len(latenesses)) if latenesses else 0.0
+            feats["acad__pct_late"] = float(sum(late_val > 0 for late_val in latenesses) / len(latenesses)) if latenesses else 0.0
 
             # Banked share
             banked = [sub.get("is_banked", 0) for _, sub in submitted_ass]

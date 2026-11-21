@@ -8,6 +8,7 @@ from pathlib import Path
 from typing import Any
 
 import matplotlib
+
 matplotlib.use("Agg")  # Headless backend
 import matplotlib.pyplot as plt
 import numpy as np
@@ -177,7 +178,6 @@ def run_full_evaluation(
         sub_info = df[["code_module", "code_presentation", "id_student", "week"] + extra_cols].drop_duplicates()
         test_pred_df = test_pred_df.merge(sub_info, on=["code_module", "code_presentation", "id_student", "week"], how="left")
 
-    tau = cfg.alerts.target_precision  # fallback or loaded threshold
 
     # 1. Earliness & Table T4
     earliness_res = compute_earliness_metrics(

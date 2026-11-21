@@ -36,12 +36,12 @@ def compute_earliness_metrics(
     for enrol_key, grp in df.groupby(enrol_key_col):
         grp_sorted = grp.sort_values("week").set_index("week")
         alert_w = first_alert_week(grp_sorted[prob_col], tau=tau, k=k_consecutive)
-        
+
         # Ground truth info
         y_eventual = int(grp["y_eventual"].max())
         withdraw_day = grp["withdraw_day"].iloc[0] if "withdraw_day" in grp.columns else np.nan
         is_imputed = bool(grp["withdraw_day_imputed"].iloc[0]) if "withdraw_day_imputed" in grp.columns else False
-        
+
         withdraw_week = np.nan
         if not pd.isna(withdraw_day):
             try:
