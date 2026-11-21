@@ -1,0 +1,12 @@
+\begin{tabular}{lllrrrr}
+\toprule
+Model\_ID & Model & Description & Test\_PRAUC & Test\_ROCAUC & Test\_F1 & Training\_Time\_s \\
+\midrule
+E0 & dummy & Eventual Base Rate Floor & 0.179100 & 0.500000 & 0.303800 & 1.000000 \\
+E8\_logreg & logreg & Classical Baseline: Logistic Regression & 0.515000 & 0.825400 & 0.112400 & 1.600000 \\
+E8\_rf & rf & Classical Baseline: Random Forest & 0.498700 & 0.885300 & 0.466900 & 2.300000 \\
+E6 & xgb & Multimodal Fusion (Acad + Beh + Eng + Ctx) & 0.452900 & 0.872500 & 0.348200 & 1.500000 \\
+E7 & xgb & Digital DNA (Fusion + Drift \& Composite) & 0.385000 & 0.836200 & 0.336300 & 1.300000 \\
+E9\_dna\_net & dna\_net & E9\_dna\_net & 0.477500 & 0.820000 & NaN & 36.700000 \\
+\bottomrule
+\end{tabular}

@@ -1,0 +1,33 @@
+seed: 42
+paths:
+  raw: data/raw/oulad
+  interim: data/interim
+  processed: data/processed
+  artifacts: artifacts
+data:
+  max_week: 38                 # weeks 0..38 considered (cap; courses are ~34-38 wks)
+  horizon_weeks: 4             # secondary label: withdraw within next 4 weeks
+  min_registered_week: 0
+  use_synthetic_if_missing: true
+features:
+  rolling_windows: [2, 4]
+  baseline_weeks: 3            # for DNA drift reference
+  include_protected_as_features: false   # fairness: default OFF
+splits:
+  strategy: grouped_student    # grouped_student | leave_one_presentation_out
+  test_size: 0.15
+  val_size: 0.15
+model:
+  xgboost: {n_estimators: 400, max_depth: 5, learning_rate: 0.05, subsample: 0.8, colsample_bytree: 0.8}
+  dna_net: {enc_dim: 32, hidden: 64, dropout: 0.2, lr: 0.001, weight_decay: 0.0001,
+            batch_size: 256, epochs: 40, patience: 6, modality_dropout: 0.0}
+alerts:
+  min_consecutive_weeks: 2
+  target_precision: 0.60       # used to choose threshold on validation set
+  low_max: 0.30
+  medium_max: null             # = tau (set at runtime)
+eval:
+  bootstrap_n: 500
+  early_recall_weeks: [3, 5, 8, 12]
+  fairness_attrs: [gender, disability, age_band, imd_band, region, highest_education]
+runs: {seeds: [42, 43, 44, 45, 46]}   # multi-seed for torch model mean±std

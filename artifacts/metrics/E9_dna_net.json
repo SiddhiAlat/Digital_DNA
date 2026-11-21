@@ -1,0 +1,22 @@
+{
+  "exp_id": "E9_dna_net",
+  "model": "dna_net",
+  "feature_set": "all",
+  "label_col": "y_eventual",
+  "mean_prauc": 0.47749106331986857,
+  "std_prauc": 0.0,
+  "test_prauc": 0.47749106331986857,
+  "test_rocauc": 0.820021645021645,
+  "seeds": [
+    42
+  ],
+  "seed_runs": [
+    {
+      "seed": 42,
+      "best_val_prauc": 0.2496341520980157,
+      "test_prauc": 0.47749106331986857,
+      "test_rocauc": 0.820021645021645
+    }
+  ],
+  "training_time_sec": 36.67098522186279
+}

@@ -1,0 +1,7 @@
+Model_ID,Model,Description,Test_PRAUC,Test_ROCAUC,Test_F1,Training_Time_s
+E0,dummy,Eventual Base Rate Floor,0.1791,0.5,0.3038,1.0
+E8_logreg,logreg,Classical Baseline: Logistic Regression,0.515,0.8254,0.1124,1.6
+E8_rf,rf,Classical Baseline: Random Forest,0.4987,0.8853,0.4669,2.3
+E6,xgb,Multimodal Fusion (Acad + Beh + Eng + Ctx),0.4529,0.8725,0.3482,1.5
+E7,xgb,Digital DNA (Fusion + Drift & Composite),0.385,0.8362,0.3363,1.3
+E9_dna_net,dna_net,E9_dna_net,0.4775,0.82,,36.7

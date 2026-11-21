@@ -1,0 +1,97 @@
+{
+  "exp_id": "E2",
+  "model": "xgb",
+  "feature_set": "beh",
+  "label_col": "y_eventual",
+  "threshold": 0.9360215067863464,
+  "n_features": 17,
+  "val_prauc": 0.2913704679032918,
+  "val_rocauc": 0.6619318181818182,
+  "test_prauc": 0.5249609382954218,
+  "test_rocauc": 0.8256995980210267,
+  "test_f1": 0.0,
+  "test_precision": 0.0,
+  "test_recall": 0.0,
+  "test_metrics": {
+    "pr_auc": 0.5249609382954218,
+    "roc_auc": 0.8256995980210267,
+    "f1": 0.0,
+    "precision": 0.0,
+    "recall": 0.0,
+    "balanced_accuracy": 0.5,
+    "confusion_matrix": [
+      [
+        770,
+        0
+      ],
+      [
+        168,
+        0
+      ]
+    ],
+    "n_samples": 938,
+    "n_pos": 168,
+    "threshold": 0.9360215067863464
+  },
+  "val_metrics": {
+    "pr_auc": 0.2913704679032918,
+    "roc_auc": 0.6619318181818182,
+    "f1": 0.009569377990430622,
+    "precision": 1.0,
+    "recall": 0.004807692307692308,
+    "balanced_accuracy": 0.5024038461538461,
+    "confusion_matrix": [
+      [
+        770,
+        0
+      ],
+      [
+        207,
+        1
+      ]
+    ],
+    "n_samples": 978,
+    "n_pos": 208,
+    "threshold": 0.9360215067863464
+  },
+  "bootstrap_ci": {
+    "pr_auc": {
+      "mean": 0.5179172501212689,
+      "std": 0.13190710425044858,
+      "low": 0.25981971065029363,
+      "high": 0.7345063238195206
+    },
+    "roc_auc": {
+      "mean": 0.8228493092098358,
+      "std": 0.05278512829089167,
+      "low": 0.7277709399813437,
+      "high": 0.9126759438134006
+    },
+    "f1": {
+      "mean": 0.0,
+      "std": 0.0,
+      "low": 0.0,
+      "high": 0.0
+    }
+  },
+  "training_time_sec": 1.5034434795379639,
+  "feature_cols": [
+    "beh__active_days_change_prev2",
+    "beh__active_days_w",
+    "beh__clicks_change_prev2",
+    "beh__clicks_cum",
+    "beh__clicks_roll2_mean",
+    "beh__clicks_roll2_std",
+    "beh__clicks_roll4_mean",
+    "beh__clicks_roll4_std",
+    "beh__clicks_trend4",
+    "beh__clicks_w",
+    "beh__days_since_last_activity",
+    "beh__first_activity_day",
+    "beh__never_active",
+    "beh__prestart_clicks",
+    "beh__sessions_proxy_w",
+    "beh__zero_week_streak",
+    "ctx__week"
+  ]
+}

@@ -1,0 +1,139 @@
+{
+  "exp_id": "E7",
+  "model": "xgb",
+  "feature_set": "all",
+  "label_col": "y_eventual",
+  "threshold": 0.04042654484510422,
+  "n_features": 59,
+  "val_prauc": 0.23061645689934573,
+  "val_rocauc": 0.5698863636363637,
+  "test_prauc": 0.3849917923482492,
+  "test_rocauc": 0.8361626468769325,
+  "test_f1": 0.33633633633633636,
+  "test_precision": 0.20216606498194944,
+  "test_recall": 1.0,
+  "test_metrics": {
+    "pr_auc": 0.3849917923482492,
+    "roc_auc": 0.8361626468769325,
+    "f1": 0.33633633633633636,
+    "precision": 0.20216606498194944,
+    "recall": 1.0,
+    "balanced_accuracy": 0.5694805194805195,
+    "confusion_matrix": [
+      [
+        107,
+        663
+      ],
+      [
+        0,
+        168
+      ]
+    ],
+    "n_samples": 938,
+    "n_pos": 168,
+    "threshold": 0.04042654484510422
+  },
+  "val_metrics": {
+    "pr_auc": 0.23061645689934573,
+    "roc_auc": 0.5698863636363637,
+    "f1": 0.39842983316977426,
+    "precision": 0.25030826140567203,
+    "recall": 0.9759615384615384,
+    "balanced_accuracy": 0.5931755744255744,
+    "confusion_matrix": [
+      [
+        162,
+        608
+      ],
+      [
+        5,
+        203
+      ]
+    ],
+    "n_samples": 978,
+    "n_pos": 208,
+    "threshold": 0.04042654484510422
+  },
+  "bootstrap_ci": {
+    "pr_auc": {
+      "mean": 0.41538733111397774,
+      "std": 0.12374911453578168,
+      "low": 0.2187013266113136,
+      "high": 0.6512585322734411
+    },
+    "roc_auc": {
+      "mean": 0.8346583485613049,
+      "std": 0.04332496721122133,
+      "low": 0.7498177794817865,
+      "high": 0.9054955766558185
+    },
+    "f1": {
+      "mean": 0.34595807099428383,
+      "std": 0.09919730199923733,
+      "low": 0.18475266101351884,
+      "high": 0.5355309090339849
+    }
+  },
+  "training_time_sec": 1.317518949508667,
+  "feature_cols": [
+    "acad__avg_lateness_days",
+    "acad__avg_score",
+    "acad__is_banked_share",
+    "acad__last_score",
+    "acad__min_score",
+    "acad__n_due",
+    "acad__n_missed",
+    "acad__n_submitted",
+    "acad__no_assessment_yet",
+    "acad__pct_late",
+    "acad__score_drop_last",
+    "acad__score_missing",
+    "acad__score_trend",
+    "acad__submission_rate",
+    "acad__weighted_avg_score",
+    "beh__active_days_change_prev2",
+    "beh__active_days_w",
+    "beh__clicks_change_prev2",
+    "beh__clicks_cum",
+    "beh__clicks_roll2_mean",
+    "beh__clicks_roll2_std",
+    "beh__clicks_roll4_mean",
+    "beh__clicks_roll4_std",
+    "beh__clicks_trend4",
+    "beh__clicks_w",
+    "beh__days_since_last_activity",
+    "beh__first_activity_day",
+    "beh__never_active",
+    "beh__prestart_clicks",
+    "beh__sessions_proxy_w",
+    "beh__zero_week_streak",
+    "ctx__module_AAA",
+    "ctx__module_BBB",
+    "ctx__module_len",
+    "ctx__num_prev_attempts",
+    "ctx__registered_days_before_start",
+    "ctx__studied_credits",
+    "ctx__week",
+    "dna__drift",
+    "dna__drift_acad",
+    "dna__drift_beh",
+    "dna__drift_eng",
+    "dna__low_activity_low_scores",
+    "dna__silent_and_late",
+    "eng__content_coverage",
+    "eng__distinct_sites_w",
+    "eng__distinct_types_w",
+    "eng__forum_active",
+    "eng__forum_clicks_cum",
+    "eng__peer_pct_clicks",
+    "eng__peer_z_clicks",
+    "eng__peer_z_submission_rate",
+    "eng__quiz_clicks_cum",
+    "eng__share_content_w",
+    "eng__share_forum_w",
+    "eng__share_live_w",
+    "eng__share_nav_w",
+    "eng__share_other_w",
+    "eng__share_quiz_w"
+  ]
+}

@@ -1,0 +1,96 @@
+{
+  "exp_id": "E1",
+  "model": "xgb",
+  "feature_set": "acad",
+  "label_col": "y_eventual",
+  "threshold": 0.046533193439245224,
+  "n_features": 16,
+  "val_prauc": 0.21138551819130466,
+  "val_rocauc": 0.49769605394605393,
+  "test_prauc": 0.3299878083240369,
+  "test_rocauc": 0.7915584415584416,
+  "test_f1": 0.32716650438169426,
+  "test_precision": 0.19557625145518046,
+  "test_recall": 1.0,
+  "test_metrics": {
+    "pr_auc": 0.3299878083240369,
+    "roc_auc": 0.7915584415584416,
+    "f1": 0.32716650438169426,
+    "precision": 0.19557625145518046,
+    "recall": 1.0,
+    "balanced_accuracy": 0.5512987012987013,
+    "confusion_matrix": [
+      [
+        79,
+        691
+      ],
+      [
+        0,
+        168
+      ]
+    ],
+    "n_samples": 938,
+    "n_pos": 168,
+    "threshold": 0.046533193439245224
+  },
+  "val_metrics": {
+    "pr_auc": 0.21138551819130466,
+    "roc_auc": 0.49769605394605393,
+    "f1": 0.3582089552238806,
+    "precision": 0.21911922663802363,
+    "recall": 0.9807692307692307,
+    "balanced_accuracy": 0.5183066933066933,
+    "confusion_matrix": [
+      [
+        43,
+        727
+      ],
+      [
+        4,
+        204
+      ]
+    ],
+    "n_samples": 978,
+    "n_pos": 208,
+    "threshold": 0.046533193439245224
+  },
+  "bootstrap_ci": {
+    "pr_auc": {
+      "mean": 0.36600471467120477,
+      "std": 0.1160879149199967,
+      "low": 0.18848444399187875,
+      "high": 0.6504727697315148
+    },
+    "roc_auc": {
+      "mean": 0.7978817772525701,
+      "std": 0.04955548790963227,
+      "low": 0.7072931404129669,
+      "high": 0.8788507219896121
+    },
+    "f1": {
+      "mean": 0.3380462931417656,
+      "std": 0.09872746777246576,
+      "low": 0.1811615350941194,
+      "high": 0.5221440489432703
+    }
+  },
+  "training_time_sec": 1.161242961883545,
+  "feature_cols": [
+    "acad__avg_lateness_days",
+    "acad__avg_score",
+    "acad__is_banked_share",
+    "acad__last_score",
+    "acad__min_score",
+    "acad__n_due",
+    "acad__n_missed",
+    "acad__n_submitted",
+    "acad__no_assessment_yet",
+    "acad__pct_late",
+    "acad__score_drop_last",
+    "acad__score_missing",
+    "acad__score_trend",
+    "acad__submission_rate",
+    "acad__weighted_avg_score",
+    "ctx__week"
+  ]
+}

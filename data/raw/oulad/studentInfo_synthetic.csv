@@ -1,0 +1,201 @@
+code_module,code_presentation,id_student,gender,region,highest_education,imd_band,age_band,num_of_prev_attempts,studied_credits,disability,final_result
+AAA,2013B,1000,M,Wales Region,A Level or Equivalent,50-60%,35-55,1,60,N,Withdrawn
+AAA,2013B,1001,M,South Region,HE Qualification,0-10%,35-55,0,180,Y,Distinction
+AAA,2013B,1002,M,London Region,Post Graduate Qualification,60-70%,35-55,0,120,N,Withdrawn
+AAA,2013B,1003,M,South Region,Post Graduate Qualification,0-10%,35-55,2,180,Y,Distinction
+AAA,2013B,1004,F,North Region,A Level or Equivalent,20-30%,35-55,1,60,Y,Withdrawn
+AAA,2013B,1005,F,London Region,HE Qualification,60-70%,0-35,1,120,N,Fail
+AAA,2013B,1006,F,North Region,HE Qualification,10-20%,55<=,1,120,Y,Pass
+AAA,2013B,1007,F,East Anglian Region,A Level or Equivalent,40-50%,55<=,1,120,Y,Pass
+AAA,2013B,1008,M,London Region,HE Qualification,90-100%,55<=,0,180,Y,Withdrawn
+AAA,2013B,1009,F,North Region,No Formal quals,80-90%,35-55,2,60,N,Pass
+AAA,2013B,1010,M,London Region,A Level or Equivalent,,0-35,0,120,Y,Pass
+AAA,2013B,1011,M,East Anglian Region,Post Graduate Qualification,,35-55,1,120,N,Fail
+AAA,2013B,1012,M,East Anglian Region,Lower Than A Level,30-40%,55<=,0,180,N,Fail
+AAA,2013B,1013,M,North Region,Post Graduate Qualification,30-40%,55<=,0,60,Y,Fail
+AAA,2013B,1014,F,London Region,Post Graduate Qualification,90-100%,55<=,0,60,N,Pass
+AAA,2013B,1015,F,Midland Region,Lower Than A Level,30-40%,55<=,0,180,N,Pass
+AAA,2013B,1016,F,Wales Region,No Formal quals,10-20%,0-35,0,60,N,Pass
+AAA,2013B,1017,M,North Region,Post Graduate Qualification,10-20%,55<=,2,120,Y,Withdrawn
+AAA,2013B,1018,M,Midland Region,A Level or Equivalent,90-100%,35-55,0,180,N,Withdrawn
+AAA,2013B,1019,M,North Region,No Formal quals,10-20%,55<=,2,180,Y,Withdrawn
+AAA,2013B,1020,F,Wales Region,Post Graduate Qualification,70-80%,55<=,1,60,Y,Pass
+AAA,2013B,1021,F,East Anglian Region,Post Graduate Qualification,20-30%,0-35,1,120,Y,Fail
+AAA,2013B,1022,F,East Anglian Region,HE Qualification,20-30%,0-35,0,60,N,Withdrawn
+AAA,2013B,1023,M,Midland Region,No Formal quals,50-60%,55<=,0,60,Y,Distinction
+AAA,2013B,1024,M,Wales Region,HE Qualification,10-20%,0-35,2,180,N,Distinction
+AAA,2013B,1025,F,Wales Region,Post Graduate Qualification,30-40%,55<=,1,180,Y,Pass
+AAA,2013B,1026,F,London Region,A Level or Equivalent,20-30%,35-55,0,180,Y,Pass
+AAA,2013B,1027,F,North Region,A Level or Equivalent,20-30%,55<=,1,60,Y,Distinction
+AAA,2013B,1028,M,North Region,Post Graduate Qualification,50-60%,55<=,0,180,N,Withdrawn
+AAA,2013B,1029,F,North Region,No Formal quals,20-30%,0-35,0,120,Y,Fail
+AAA,2013B,1030,M,South Region,No Formal quals,80-90%,55<=,0,120,N,Fail
+AAA,2013B,1031,F,London Region,Lower Than A Level,70-80%,0-35,2,60,Y,Pass
+AAA,2013B,1032,M,North Region,Post Graduate Qualification,10-20%,0-35,2,180,N,Fail
+AAA,2013B,1033,F,South Region,A Level or Equivalent,60-70%,0-35,2,120,Y,Pass
+AAA,2013B,1034,F,East Anglian Region,No Formal quals,70-80%,35-55,2,60,N,Distinction
+AAA,2013B,1035,F,London Region,HE Qualification,0-10%,55<=,0,60,Y,Withdrawn
+AAA,2013B,1036,M,South Region,Post Graduate Qualification,0-10%,55<=,2,180,Y,Distinction
+AAA,2013B,1037,F,East Anglian Region,No Formal quals,80-90%,0-35,0,60,N,Distinction
+AAA,2013B,1038,M,South Region,No Formal quals,30-40%,35-55,2,120,Y,Withdrawn
+AAA,2013B,1039,M,North Region,A Level or Equivalent,30-40%,55<=,0,60,Y,Fail
+AAA,2013B,1040,M,North Region,Post Graduate Qualification,30-40%,35-55,0,120,N,Withdrawn
+AAA,2013B,1041,F,North Region,HE Qualification,30-40%,35-55,1,120,N,Pass
+AAA,2013B,1042,F,Wales Region,No Formal quals,30-40%,55<=,2,120,N,Fail
+AAA,2013B,1043,M,London Region,A Level or Equivalent,0-10%,35-55,1,60,N,Withdrawn
+AAA,2013B,1044,M,North Region,Lower Than A Level,60-70%,35-55,2,60,N,Pass
+AAA,2013B,1045,F,North Region,A Level or Equivalent,60-70%,0-35,2,60,Y,Pass
+AAA,2013B,1046,F,South Region,No Formal quals,40-50%,35-55,1,120,N,Withdrawn
+AAA,2013B,1047,M,East Anglian Region,Lower Than A Level,40-50%,0-35,2,180,N,Withdrawn
+AAA,2013B,1048,F,London Region,A Level or Equivalent,90-100%,35-55,2,180,N,Fail
+AAA,2013B,1049,M,Midland Region,Post Graduate Qualification,40-50%,55<=,1,120,Y,Fail
+AAA,2013J,1050,M,Midland Region,Lower Than A Level,50-60%,0-35,2,120,N,Pass
+AAA,2013J,1051,M,Wales Region,No Formal quals,70-80%,0-35,1,180,N,Distinction
+AAA,2013J,1052,M,North Region,HE Qualification,20-30%,55<=,1,180,N,Pass
+AAA,2013J,1053,F,London Region,No Formal quals,40-50%,0-35,1,180,Y,Withdrawn
+AAA,2013J,1054,F,Wales Region,Lower Than A Level,,0-35,1,60,N,Distinction
+AAA,2013J,1055,M,Wales Region,A Level or Equivalent,80-90%,35-55,2,180,N,Fail
+AAA,2013J,1056,M,South Region,A Level or Equivalent,0-10%,55<=,1,60,N,Withdrawn
+AAA,2013J,1057,M,East Anglian Region,No Formal quals,10-20%,35-55,0,120,Y,Pass
+AAA,2013J,1058,M,Wales Region,Lower Than A Level,70-80%,0-35,1,60,N,Fail
+AAA,2013J,1059,M,Wales Region,No Formal quals,20-30%,0-35,0,120,Y,Withdrawn
+AAA,2013J,1060,F,Midland Region,No Formal quals,20-30%,0-35,1,60,Y,Distinction
+AAA,2013J,1061,M,London Region,A Level or Equivalent,,0-35,2,120,Y,Withdrawn
+AAA,2013J,1062,M,Midland Region,Lower Than A Level,60-70%,35-55,0,60,Y,Withdrawn
+AAA,2013J,1063,F,London Region,Lower Than A Level,40-50%,0-35,1,60,N,Withdrawn
+AAA,2013J,1064,F,East Anglian Region,Lower Than A Level,40-50%,0-35,0,180,Y,Withdrawn
+AAA,2013J,1065,F,Midland Region,No Formal quals,60-70%,0-35,2,120,N,Fail
+AAA,2013J,1066,M,Midland Region,HE Qualification,40-50%,55<=,0,60,N,Fail
+AAA,2013J,1067,M,South Region,No Formal quals,,35-55,2,180,N,Withdrawn
+AAA,2013J,1068,F,East Anglian Region,Post Graduate Qualification,70-80%,0-35,0,180,Y,Withdrawn
+AAA,2013J,1069,F,East Anglian Region,A Level or Equivalent,50-60%,35-55,0,60,Y,Fail
+AAA,2013J,1070,F,North Region,Lower Than A Level,10-20%,55<=,2,120,N,Pass
+AAA,2013J,1071,M,Midland Region,Post Graduate Qualification,0-10%,0-35,2,180,N,Fail
+AAA,2013J,1072,M,Midland Region,A Level or Equivalent,20-30%,55<=,2,120,N,Distinction
+AAA,2013J,1073,F,Wales Region,Post Graduate Qualification,50-60%,55<=,1,60,Y,Pass
+AAA,2013J,1074,M,Midland Region,HE Qualification,60-70%,35-55,1,120,Y,Distinction
+AAA,2013J,1075,M,South Region,No Formal quals,30-40%,35-55,0,180,N,Pass
+AAA,2013J,1076,M,London Region,No Formal quals,10-20%,0-35,0,120,Y,Withdrawn
+AAA,2013J,1077,F,East Anglian Region,Post Graduate Qualification,70-80%,35-55,2,120,N,Fail
+AAA,2013J,1078,M,East Anglian Region,Lower Than A Level,50-60%,35-55,0,60,N,Withdrawn
+AAA,2013J,1079,F,Wales Region,A Level or Equivalent,70-80%,0-35,0,180,N,Fail
+AAA,2013J,1080,F,North Region,Post Graduate Qualification,10-20%,55<=,1,120,N,Pass
+AAA,2013J,1081,M,North Region,Lower Than A Level,70-80%,35-55,2,120,Y,Fail
+AAA,2013J,1082,F,East Anglian Region,Lower Than A Level,50-60%,0-35,0,180,Y,Withdrawn
+AAA,2013J,1083,M,Midland Region,Post Graduate Qualification,90-100%,0-35,2,180,N,Withdrawn
+AAA,2013J,1084,F,North Region,A Level or Equivalent,20-30%,0-35,1,180,Y,Fail
+AAA,2013J,1085,F,North Region,Lower Than A Level,10-20%,35-55,2,180,Y,Withdrawn
+AAA,2013J,1086,M,Wales Region,A Level or Equivalent,50-60%,0-35,2,180,N,Withdrawn
+AAA,2013J,1087,F,North Region,No Formal quals,30-40%,55<=,1,120,N,Fail
+AAA,2013J,1088,F,East Anglian Region,HE Qualification,30-40%,55<=,1,60,Y,Pass
+AAA,2013J,1089,M,London Region,Lower Than A Level,70-80%,0-35,2,180,N,Withdrawn
+AAA,2013J,1090,M,South Region,A Level or Equivalent,30-40%,0-35,1,120,N,Distinction
+AAA,2013J,1091,F,South Region,Lower Than A Level,40-50%,55<=,0,120,N,Fail
+AAA,2013J,1092,F,London Region,HE Qualification,70-80%,35-55,1,60,Y,Pass
+AAA,2013J,1093,M,Midland Region,A Level or Equivalent,,55<=,0,180,Y,Pass
+AAA,2013J,1094,F,Wales Region,Lower Than A Level,10-20%,55<=,1,60,N,Withdrawn
+AAA,2013J,1095,F,North Region,Lower Than A Level,80-90%,35-55,0,180,N,Withdrawn
+AAA,2013J,1096,M,South Region,HE Qualification,40-50%,35-55,0,180,N,Withdrawn
+AAA,2013J,1097,M,North Region,Post Graduate Qualification,20-30%,55<=,0,60,Y,Pass
+AAA,2013J,1098,F,South Region,Lower Than A Level,70-80%,0-35,0,60,Y,Pass
+AAA,2013J,1099,F,London Region,A Level or Equivalent,30-40%,35-55,2,180,Y,Fail
+BBB,2013B,1100,F,East Anglian Region,Lower Than A Level,0-10%,55<=,2,180,Y,Withdrawn
+BBB,2013B,1101,M,North Region,Post Graduate Qualification,80-90%,0-35,0,180,Y,Pass
+BBB,2013B,1102,M,Midland Region,Lower Than A Level,60-70%,55<=,0,180,Y,Withdrawn
+BBB,2013B,1103,M,East Anglian Region,Lower Than A Level,30-40%,35-55,2,180,N,Fail
+BBB,2013B,1104,M,London Region,Lower Than A Level,0-10%,55<=,0,60,N,Pass
+BBB,2013B,1105,M,North Region,Lower Than A Level,20-30%,35-55,0,180,N,Pass
+BBB,2013B,1106,F,Wales Region,HE Qualification,10-20%,0-35,2,180,N,Withdrawn
+BBB,2013B,1107,F,Wales Region,Lower Than A Level,50-60%,35-55,1,120,Y,Distinction
+BBB,2013B,1108,F,East Anglian Region,A Level or Equivalent,70-80%,35-55,1,180,Y,Pass
+BBB,2013B,1109,M,Midland Region,Lower Than A Level,30-40%,35-55,1,120,Y,Pass
+BBB,2013B,1110,F,South Region,HE Qualification,70-80%,35-55,0,120,N,Pass
+BBB,2013B,1111,F,East Anglian Region,HE Qualification,30-40%,0-35,2,180,N,Distinction
+BBB,2013B,1112,M,Wales Region,Post Graduate Qualification,90-100%,55<=,1,180,N,Pass
+BBB,2013B,1113,F,London Region,Post Graduate Qualification,90-100%,35-55,2,180,N,Distinction
+BBB,2013B,1114,M,Wales Region,HE Qualification,10-20%,0-35,2,60,Y,Pass
+BBB,2013B,1115,M,Midland Region,HE Qualification,60-70%,35-55,0,60,N,Pass
+BBB,2013B,1116,M,London Region,Post Graduate Qualification,10-20%,35-55,2,60,Y,Pass
+BBB,2013B,1117,M,Wales Region,HE Qualification,0-10%,0-35,0,180,N,Fail
+BBB,2013B,1118,F,North Region,No Formal quals,0-10%,55<=,2,120,N,Withdrawn
+BBB,2013B,1119,M,South Region,Post Graduate Qualification,10-20%,0-35,2,120,N,Pass
+BBB,2013B,1120,M,Wales Region,A Level or Equivalent,50-60%,55<=,2,120,Y,Fail
+BBB,2013B,1121,F,North Region,No Formal quals,70-80%,0-35,0,60,N,Withdrawn
+BBB,2013B,1122,M,East Anglian Region,Post Graduate Qualification,,0-35,0,60,Y,Pass
+BBB,2013B,1123,F,East Anglian Region,Lower Than A Level,60-70%,0-35,0,120,Y,Fail
+BBB,2013B,1124,M,South Region,No Formal quals,10-20%,35-55,2,60,N,Pass
+BBB,2013B,1125,M,London Region,Post Graduate Qualification,90-100%,0-35,1,120,Y,Fail
+BBB,2013B,1126,M,Wales Region,Lower Than A Level,0-10%,35-55,2,60,N,Distinction
+BBB,2013B,1127,F,South Region,HE Qualification,40-50%,55<=,2,180,Y,Fail
+BBB,2013B,1128,M,London Region,Lower Than A Level,20-30%,35-55,0,180,Y,Fail
+BBB,2013B,1129,F,South Region,HE Qualification,10-20%,0-35,2,180,Y,Pass
+BBB,2013B,1130,M,East Anglian Region,A Level or Equivalent,10-20%,35-55,0,180,N,Fail
+BBB,2013B,1131,M,South Region,Lower Than A Level,30-40%,55<=,2,60,Y,Pass
+BBB,2013B,1132,M,Midland Region,HE Qualification,20-30%,35-55,0,180,N,Fail
+BBB,2013B,1133,M,North Region,HE Qualification,40-50%,35-55,1,180,N,Withdrawn
+BBB,2013B,1134,F,Wales Region,A Level or Equivalent,40-50%,35-55,2,120,N,Withdrawn
+BBB,2013B,1135,M,South Region,No Formal quals,60-70%,0-35,2,180,Y,Distinction
+BBB,2013B,1136,M,Wales Region,A Level or Equivalent,0-10%,55<=,0,180,N,Withdrawn
+BBB,2013B,1137,M,London Region,Post Graduate Qualification,,35-55,2,180,N,Withdrawn
+BBB,2013B,1138,F,North Region,HE Qualification,70-80%,55<=,2,60,N,Pass
+BBB,2013B,1139,M,London Region,No Formal quals,70-80%,0-35,1,120,Y,Pass
+BBB,2013B,1140,F,North Region,A Level or Equivalent,0-10%,55<=,0,120,N,Pass
+BBB,2013B,1141,M,Wales Region,No Formal quals,20-30%,0-35,1,60,N,Distinction
+BBB,2013B,1142,M,East Anglian Region,Post Graduate Qualification,90-100%,0-35,1,180,N,Distinction
+BBB,2013B,1143,F,Midland Region,Post Graduate Qualification,50-60%,55<=,2,180,N,Fail
+BBB,2013B,1144,F,East Anglian Region,Post Graduate Qualification,80-90%,35-55,1,120,N,Distinction
+BBB,2013B,1145,F,London Region,Lower Than A Level,30-40%,55<=,0,120,Y,Distinction
+BBB,2013B,1146,M,Midland Region,Lower Than A Level,40-50%,55<=,2,180,Y,Fail
+BBB,2013B,1147,M,North Region,A Level or Equivalent,20-30%,35-55,2,180,Y,Withdrawn
+BBB,2013B,1148,M,Midland Region,No Formal quals,70-80%,35-55,0,60,Y,Fail
+BBB,2013B,1149,M,South Region,No Formal quals,80-90%,0-35,0,60,Y,Distinction
+BBB,2013J,1150,F,Midland Region,Post Graduate Qualification,0-10%,0-35,1,120,N,Withdrawn
+BBB,2013J,1151,M,South Region,Post Graduate Qualification,70-80%,55<=,0,180,N,Withdrawn
+BBB,2013J,1152,F,London Region,Lower Than A Level,90-100%,35-55,1,60,N,Withdrawn
+BBB,2013J,1153,M,Midland Region,A Level or Equivalent,60-70%,0-35,2,60,Y,Pass
+BBB,2013J,1154,F,South Region,Post Graduate Qualification,0-10%,55<=,1,180,N,Pass
+BBB,2013J,1155,F,Wales Region,A Level or Equivalent,90-100%,35-55,1,60,Y,Pass
+BBB,2013J,1156,M,East Anglian Region,Post Graduate Qualification,90-100%,55<=,0,120,N,Pass
+BBB,2013J,1157,F,Midland Region,Post Graduate Qualification,40-50%,55<=,0,180,Y,Withdrawn
+BBB,2013J,1158,M,Wales Region,Lower Than A Level,50-60%,0-35,1,120,N,Fail
+BBB,2013J,1159,F,London Region,A Level or Equivalent,0-10%,35-55,1,120,Y,Pass
+BBB,2013J,1160,M,South Region,Post Graduate Qualification,80-90%,35-55,0,60,N,Pass
+BBB,2013J,1161,M,East Anglian Region,A Level or Equivalent,50-60%,35-55,0,120,N,Withdrawn
+BBB,2013J,1162,F,London Region,Post Graduate Qualification,90-100%,35-55,0,180,Y,Withdrawn
+BBB,2013J,1163,M,South Region,Lower Than A Level,20-30%,0-35,0,120,N,Withdrawn
+BBB,2013J,1164,M,East Anglian Region,Post Graduate Qualification,40-50%,0-35,1,120,Y,Withdrawn
+BBB,2013J,1165,F,North Region,No Formal quals,50-60%,55<=,2,180,N,Pass
+BBB,2013J,1166,F,North Region,A Level or Equivalent,60-70%,0-35,1,180,N,Fail
+BBB,2013J,1167,M,Wales Region,No Formal quals,0-10%,35-55,0,180,Y,Distinction
+BBB,2013J,1168,M,Wales Region,No Formal quals,80-90%,0-35,0,180,N,Pass
+BBB,2013J,1169,F,Midland Region,No Formal quals,40-50%,55<=,2,120,Y,Withdrawn
+BBB,2013J,1170,M,London Region,HE Qualification,20-30%,0-35,0,120,Y,Pass
+BBB,2013J,1171,F,South Region,No Formal quals,30-40%,35-55,0,120,Y,Withdrawn
+BBB,2013J,1172,F,Midland Region,Post Graduate Qualification,50-60%,35-55,2,60,Y,Pass
+BBB,2013J,1173,F,Wales Region,HE Qualification,70-80%,0-35,1,120,N,Withdrawn
+BBB,2013J,1174,M,East Anglian Region,Post Graduate Qualification,0-10%,0-35,1,60,Y,Distinction
+BBB,2013J,1175,F,North Region,HE Qualification,50-60%,55<=,0,120,Y,Distinction
+BBB,2013J,1176,F,London Region,HE Qualification,30-40%,55<=,1,60,N,Withdrawn
+BBB,2013J,1177,F,London Region,Lower Than A Level,0-10%,0-35,2,120,Y,Pass
+BBB,2013J,1178,M,North Region,No Formal quals,10-20%,55<=,1,180,N,Distinction
+BBB,2013J,1179,F,London Region,Lower Than A Level,60-70%,0-35,2,60,N,Withdrawn
+BBB,2013J,1180,M,London Region,No Formal quals,30-40%,35-55,0,60,Y,Pass
+BBB,2013J,1181,F,Wales Region,A Level or Equivalent,30-40%,55<=,0,120,Y,Fail
+BBB,2013J,1182,F,East Anglian Region,No Formal quals,20-30%,55<=,2,180,N,Fail
+BBB,2013J,1183,F,Midland Region,Post Graduate Qualification,0-10%,35-55,0,180,Y,Pass
+BBB,2013J,1184,M,South Region,Lower Than A Level,0-10%,35-55,1,120,Y,Pass
+BBB,2013J,1185,F,London Region,Lower Than A Level,80-90%,55<=,0,120,Y,Pass
+BBB,2013J,1186,F,North Region,Lower Than A Level,50-60%,0-35,0,120,Y,Withdrawn
+BBB,2013J,1187,M,South Region,No Formal quals,40-50%,55<=,2,180,Y,Fail
+BBB,2013J,1188,M,South Region,A Level or Equivalent,30-40%,55<=,1,60,Y,Withdrawn
+BBB,2013J,1189,M,South Region,Post Graduate Qualification,40-50%,55<=,2,120,N,Withdrawn
+BBB,2013J,1190,M,London Region,No Formal quals,60-70%,55<=,0,60,N,Withdrawn
+BBB,2013J,1191,M,Wales Region,Post Graduate Qualification,50-60%,55<=,1,60,N,Distinction
+BBB,2013J,1192,F,East Anglian Region,HE Qualification,0-10%,55<=,2,120,N,Pass
+BBB,2013J,1193,F,Midland Region,A Level or Equivalent,70-80%,0-35,0,180,Y,Withdrawn
+BBB,2013J,1194,M,South Region,A Level or Equivalent,10-20%,35-55,0,60,N,Pass
+BBB,2013J,1195,M,London Region,A Level or Equivalent,20-30%,55<=,1,60,Y,Distinction
+BBB,2013J,1196,F,Midland Region,No Formal quals,0-10%,0-35,0,60,Y,Pass
+BBB,2013J,1197,M,North Region,A Level or Equivalent,90-100%,35-55,2,120,Y,Withdrawn
+BBB,2013J,1198,M,London Region,No Formal quals,60-70%,55<=,0,120,N,Pass
+BBB,2013J,1199,F,Wales Region,HE Qualification,0-10%,0-35,1,120,N,Pass

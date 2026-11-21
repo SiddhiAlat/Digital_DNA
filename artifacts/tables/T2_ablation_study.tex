@@ -1,0 +1,13 @@
+\begin{tabular}{lllrrrlrr}
+\toprule
+Exp & Description & Features & N\_Features & Val\_PRAUC & Test\_PRAUC & PRAUC\_95CI & Test\_ROCAUC & Test\_F1 \\
+\midrule
+E1 & Single Signal: Academic Only & acad & 16 & 0.211400 & 0.330000 & [0.188, 0.650] & 0.791600 & 0.327200 \\
+E2 & Single Signal: Behavioural Only & beh & 17 & 0.291400 & 0.525000 & [0.260, 0.735] & 0.825700 & 0.000000 \\
+E3 & Single Signal: Engagement Only & eng & 16 & 0.426200 & 0.360200 & [0.146, 0.624] & 0.750400 & 0.055600 \\
+E4 & Signal Pair: Academic + Behavioural & acad\_beh & 32 & 0.227000 & 0.543200 & [0.293, 0.831] & 0.894100 & 0.414800 \\
+E5 & Signal Pair: Behavioural + Engagement & beh\_eng & 32 & 0.339600 & 0.509700 & [0.194, 0.728] & 0.810900 & 0.450400 \\
+E6 & Multimodal Fusion (Acad + Beh + Eng + Ctx) & fusion & 53 & 0.209100 & 0.452900 & [0.224, 0.757] & 0.872500 & 0.348200 \\
+E7 & Digital DNA (Fusion + Drift \& Composite) & all & 59 & 0.230600 & 0.385000 & [0.219, 0.651] & 0.836200 & 0.336300 \\
+\bottomrule
+\end{tabular}

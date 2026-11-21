@@ -1,0 +1,112 @@
+{
+  "exp_id": "E4",
+  "model": "xgb",
+  "feature_set": "acad_beh",
+  "label_col": "y_eventual",
+  "threshold": 0.12514548003673553,
+  "n_features": 32,
+  "val_prauc": 0.22698677152408067,
+  "val_rocauc": 0.5777566183816184,
+  "test_prauc": 0.5432136845889481,
+  "test_rocauc": 0.8941249226963514,
+  "test_f1": 0.4148148148148148,
+  "test_precision": 0.2616822429906542,
+  "test_recall": 1.0,
+  "test_metrics": {
+    "pr_auc": 0.5432136845889481,
+    "roc_auc": 0.8941249226963514,
+    "f1": 0.4148148148148148,
+    "precision": 0.2616822429906542,
+    "recall": 1.0,
+    "balanced_accuracy": 0.6922077922077923,
+    "confusion_matrix": [
+      [
+        296,
+        474
+      ],
+      [
+        0,
+        168
+      ]
+    ],
+    "n_samples": 938,
+    "n_pos": 168,
+    "threshold": 0.12514548003673553
+  },
+  "val_metrics": {
+    "pr_auc": 0.22698677152408067,
+    "roc_auc": 0.5777566183816184,
+    "f1": 0.4161849710982659,
+    "precision": 0.273972602739726,
+    "recall": 0.8653846153846154,
+    "balanced_accuracy": 0.622952047952048,
+    "confusion_matrix": [
+      [
+        293,
+        477
+      ],
+      [
+        28,
+        180
+      ]
+    ],
+    "n_samples": 978,
+    "n_pos": 208,
+    "threshold": 0.12514548003673553
+  },
+  "bootstrap_ci": {
+    "pr_auc": {
+      "mean": 0.5677619760698489,
+      "std": 0.1510529996715906,
+      "low": 0.2925884673257628,
+      "high": 0.8306111618074694
+    },
+    "roc_auc": {
+      "mean": 0.8911381132380637,
+      "std": 0.03826428919809158,
+      "low": 0.8108075021863317,
+      "high": 0.9526971831358912
+    },
+    "f1": {
+      "mean": 0.4222926772619342,
+      "std": 0.1083776231508711,
+      "low": 0.23882695820350283,
+      "high": 0.619395706190061
+    }
+  },
+  "training_time_sec": 1.8649189472198486,
+  "feature_cols": [
+    "acad__avg_lateness_days",
+    "acad__avg_score",
+    "acad__is_banked_share",
+    "acad__last_score",
+    "acad__min_score",
+    "acad__n_due",
+    "acad__n_missed",
+    "acad__n_submitted",
+    "acad__no_assessment_yet",
+    "acad__pct_late",
+    "acad__score_drop_last",
+    "acad__score_missing",
+    "acad__score_trend",
+    "acad__submission_rate",
+    "acad__weighted_avg_score",
+    "beh__active_days_change_prev2",
+    "beh__active_days_w",
+    "beh__clicks_change_prev2",
+    "beh__clicks_cum",
+    "beh__clicks_roll2_mean",
+    "beh__clicks_roll2_std",
+    "beh__clicks_roll4_mean",
+    "beh__clicks_roll4_std",
+    "beh__clicks_trend4",
+    "beh__clicks_w",
+    "beh__days_since_last_activity",
+    "beh__first_activity_day",
+    "beh__never_active",
+    "beh__prestart_clicks",
+    "beh__sessions_proxy_w",
+    "beh__zero_week_streak",
+    "ctx__week"
+  ]
+}

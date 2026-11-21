@@ -1,0 +1,96 @@
+{
+  "exp_id": "E3",
+  "model": "xgb",
+  "feature_set": "eng",
+  "label_col": "y_eventual",
+  "threshold": 0.797911524772644,
+  "n_features": 16,
+  "val_prauc": 0.4262227072248695,
+  "val_rocauc": 0.7690746753246753,
+  "test_prauc": 0.36024633043077675,
+  "test_rocauc": 0.7503749226963512,
+  "test_f1": 0.05555555555555555,
+  "test_precision": 0.4166666666666667,
+  "test_recall": 0.02976190476190476,
+  "test_metrics": {
+    "pr_auc": 0.36024633043077675,
+    "roc_auc": 0.7503749226963512,
+    "f1": 0.05555555555555555,
+    "precision": 0.4166666666666667,
+    "recall": 0.02976190476190476,
+    "balanced_accuracy": 0.5103354978354978,
+    "confusion_matrix": [
+      [
+        763,
+        7
+      ],
+      [
+        163,
+        5
+      ]
+    ],
+    "n_samples": 938,
+    "n_pos": 168,
+    "threshold": 0.797911524772644
+  },
+  "val_metrics": {
+    "pr_auc": 0.4262227072248695,
+    "roc_auc": 0.7690746753246753,
+    "f1": 0.0639269406392694,
+    "precision": 0.6363636363636364,
+    "recall": 0.03365384615384615,
+    "balanced_accuracy": 0.5142295204795205,
+    "confusion_matrix": [
+      [
+        766,
+        4
+      ],
+      [
+        201,
+        7
+      ]
+    ],
+    "n_samples": 978,
+    "n_pos": 208,
+    "threshold": 0.797911524772644
+  },
+  "bootstrap_ci": {
+    "pr_auc": {
+      "mean": 0.3746685135411338,
+      "std": 0.12305320523011322,
+      "low": 0.1455329262880974,
+      "high": 0.6244855987248815
+    },
+    "roc_auc": {
+      "mean": 0.7424802499833487,
+      "std": 0.05530306198624345,
+      "low": 0.6331208648621198,
+      "high": 0.843233446792582
+    },
+    "f1": {
+      "mean": 0.05125981359665947,
+      "std": 0.025775094640866924,
+      "low": 0.0,
+      "high": 0.10273228507249327
+    }
+  },
+  "training_time_sec": 2.245987892150879,
+  "feature_cols": [
+    "ctx__week",
+    "eng__content_coverage",
+    "eng__distinct_sites_w",
+    "eng__distinct_types_w",
+    "eng__forum_active",
+    "eng__forum_clicks_cum",
+    "eng__peer_pct_clicks",
+    "eng__peer_z_clicks",
+    "eng__peer_z_submission_rate",
+    "eng__quiz_clicks_cum",
+    "eng__share_content_w",
+    "eng__share_forum_w",
+    "eng__share_live_w",
+    "eng__share_nav_w",
+    "eng__share_other_w",
+    "eng__share_quiz_w"
+  ]
+}
